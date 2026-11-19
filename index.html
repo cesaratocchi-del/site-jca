@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Container Usado — Venda e Locação direto de Paranaguá | JCA</title>
+<meta name="description" content="Container usado com procedência garantida e nota fiscal. Dry, HC e Reefer direto do Porto de Paranaguá. Venda, locação e projetos habitáveis para todo o Brasil.">
+<meta name="keywords" content="container usado, venda de container usado, container usado preço, comprar container usado, locação de container, container habitável, kitnet container, container reefer, Paranaguá">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="canonical" href="https://vendadecontainersusados.com.br/">
+<meta property="og:title" content="Container Usado — Venda e Locação direto do Porto de Paranaguá | JCA">
+<meta property="og:description" content="Container usado com procedência garantida e nota fiscal. Dry, HC e Reefer direto do Porto de Paranaguá para todo o Brasil.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vendadecontainersusados.com.br/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; color: #333; background: #fff; line-height: 1.6; }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+
+:root {
+  --laranja: #FF6600;
+  --bordo: #8C1414;
+  --bordo-escuro: #6B0F0F;
+  --branco: #FFFFFF;
+  --cinza-claro: #F5F5F5;
+  --cinza-texto: #555;
+  --escuro: #1a1a1a;
+  --whatsapp: #25D366;
+  --whatsapp-hover: #1EBE57;
+}
+
+/* ====== HEADER ====== */
+.header {
+  background: var(--escuro);
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.header-logo { height: 44px; }
+.header-nav { display: flex; align-items: center; gap: 32px; }
+.header-nav a {
+  color: var(--branco);
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s;
+  letter-spacing: 0.3px;
+}
+.header-nav a:hover { color: var(--laranja); }
+.header-nav a.active { color: var(--laranja); }
+.btn-whatsapp-header {
+  background: var(--whatsapp);
+  color: var(--branco) !important;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.2s;
+}
+.btn-whatsapp-header:hover { background: var(--whatsapp-hover); }
+.btn-whatsapp-header svg { width: 18px; height: 18px; fill: #fff; }
+.menu-toggle { display: none; background: none; border: none; cursor: pointer; }
+.menu-toggle span { display: block; width: 24px; height: 2px; background: #fff; margin: 5px 0; transition: 0.3s; }
+
+/* ====== HERO ====== */
+.hero {
+  background: linear-gradient(135deg, rgba(140,20,20,0.88) 0%, rgba(107,15,15,0.90) 100%), url('assets/Imagem Hero/hero-paranagua.webp') center/cover no-repeat;
+  padding: 100px 40px;
+  text-align: center;
+  color: var(--branco);
+}
+.hero h1 {
+  font-size: 46px;
+  font-weight: 800;
+  margin-bottom: 18px;
+  line-height: 1.15;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.hero p {
+  font-size: 18px;
+  max-width: 650px;
+  margin: 0 auto 36px;
+  opacity: 0.92;
+  line-height: 1.7;
+}
+.hero-cta-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.btn-hero-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--whatsapp);
+  color: #fff;
+  padding: 16px 32px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  transition: background 0.2s, transform 0.2s;
+}
+.btn-hero-whatsapp:hover { background: var(--whatsapp-hover); transform: scale(1.03); }
+.btn-hero-whatsapp svg { width: 22px; height: 22px; fill: #fff; }
+.btn-hero-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  color: #fff;
+  padding: 16px 32px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  border: 2px solid rgba(255,255,255,0.4);
+  transition: border-color 0.2s, background 0.2s;
+}
+.btn-hero-secondary:hover { border-color: #fff; background: rgba(255,255,255,0.08); }
+
+/* ====== SEÇÕES ====== */
+.section { padding: 80px 40px; max-width: 1100px; margin: 0 auto; }
+.section-gray { background: var(--cinza-claro); }
+.section-title {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: var(--bordo);
+}
+.section-title-center { text-align: center; }
+.section-subtitle {
+  font-size: 16px;
+  color: var(--cinza-texto);
+  max-width: 650px;
+  margin-bottom: 32px;
+}
+.section-subtitle-center {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 48px;
+}
+
+/* ====== CARROSSEL CLIENTES ====== */
+.carrossel-wrapper {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  padding: 20px 0;
+}
+.carrossel-wrapper::before,
+.carrossel-wrapper::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 100px;
+  z-index: 2;
+  pointer-events: none;
+}
+.carrossel-wrapper::before { left: 0; background: linear-gradient(to right, #fff, transparent); }
+.carrossel-wrapper::after { right: 0; background: linear-gradient(to left, #fff, transparent); }
+.carrossel-track {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  animation: scroll-carrossel 35s linear infinite;
+  width: max-content;
+}
+.carrossel-track:hover { animation-play-state: paused; }
+.carrossel-item {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--branco);
+  padding: 20px 40px;
+  border-radius: 12px;
+  min-width: 260px;
+  height: 130px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+}
+.carrossel-item:hover { transform: scale(1.05); box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
+.carrossel-item img {
+  max-height: 95px;
+  max-width: 220px;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: 0.6;
+  transition: filter 0.3s, opacity 0.3s;
+}
+.carrossel-item:hover img { filter: grayscale(0%); opacity: 1; }
+@keyframes scroll-carrossel {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ====== DIFERENCIAIS (3 colunas) ====== */
+.diff-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+.diff-card {
+  text-align: center;
+  padding: 40px 28px;
+  border-radius: 12px;
+  background: var(--branco);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  border-top: 4px solid var(--laranja);
+}
+.diff-card svg { width: 48px; height: 48px; margin: 0 auto 16px; }
+.diff-card h3 { font-size: 18px; font-weight: 700; color: var(--bordo); margin-bottom: 10px; }
+.diff-card p { font-size: 14px; color: var(--cinza-texto); line-height: 1.7; }
+
+/* ====== SERVIÇOS ====== */
+.servicos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.servico-card {
+  background: var(--branco);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.servico-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.1); }
+.servico-card-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.servico-card-body { padding: 28px; }
+.servico-card h3 { font-size: 18px; font-weight: 700; color: var(--bordo); margin-bottom: 10px; }
+.servico-card p { font-size: 14px; color: var(--cinza-texto); line-height: 1.7; margin-bottom: 16px; }
+.servico-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--laranja);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: gap 0.2s;
+}
+.servico-link:hover { gap: 10px; }
+
+/* ====== CONTAINERS (tipos) ====== */
+.containers-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+.container-card {
+  background: var(--branco);
+  border-radius: 12px;
+  padding: 32px 28px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+}
+.container-card-img {
+  width: 100%;
+  max-height: 180px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+.container-card-destaque {
+  position: relative;
+  border: 2px solid var(--laranja);
+}
+.badge-destaque {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: var(--laranja);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 5px 14px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.container-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--bordo);
+  margin-bottom: 8px;
+}
+.container-tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--laranja);
+  background: rgba(255,102,0,0.08);
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 14px;
+  width: fit-content;
+}
+.container-card p {
+  font-size: 14px;
+  color: var(--cinza-texto);
+  line-height: 1.7;
+  flex-grow: 1;
+  margin-bottom: 18px;
+}
+.btn-orcamento {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bordo);
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s;
+  width: fit-content;
+}
+.btn-orcamento:hover { background: var(--bordo-escuro); }
+.btn-orcamento svg { width: 16px; height: 16px; fill: #fff; }
+
+/* ====== VANTAGENS (4 colunas) ====== */
+.vantagens-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+}
+.vantagem-item { text-align: center; }
+.vantagem-icon {
+  width: 80px;
+  height: 80px;
+  background: rgba(255,102,0,0.08);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+}
+.vantagem-icon svg { width: 28px; height: 28px; }
+.vantagem-item h4 { font-size: 15px; font-weight: 700; color: var(--bordo); margin-bottom: 6px; }
+.vantagem-item p { font-size: 13px; color: var(--cinza-texto); line-height: 1.6; }
+
+/* ====== SOBRE (resumo) ====== */
+.sobre-home {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+.sobre-home-text p {
+  font-size: 15px;
+  color: var(--cinza-texto);
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+.sobre-home-text p strong { color: var(--bordo); }
+.sobre-home-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.stat-box {
+  background: var(--branco);
+  border-radius: 12px;
+  padding: 28px 20px;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  border-left: 4px solid var(--laranja);
+}
+.stat-box .num {
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--laranja);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.stat-box h4 { font-size: 14px; font-weight: 600; color: var(--bordo); margin-bottom: 4px; }
+.stat-box p { font-size: 12px; color: var(--cinza-texto); }
+
+/* ====== FAQ ====== */
+.faq-list { max-width: 800px; margin: 0 auto; }
+.faq-item {
+  border-bottom: 1px solid #e5e5e5;
+  padding: 0;
+}
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 20px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--bordo);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+  transition: color 0.2s;
+}
+.faq-question:hover { color: var(--laranja); }
+.faq-question::after {
+  content: '+';
+  font-size: 22px;
+  font-weight: 300;
+  color: var(--laranja);
+  transition: transform 0.3s;
+  flex-shrink: 0;
+  margin-left: 16px;
+}
+.faq-item.open .faq-question::after {
+  transform: rotate(45deg);
+}
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+}
+.faq-item.open .faq-answer {
+  max-height: 300px;
+  padding-bottom: 20px;
+}
+.faq-answer p {
+  font-size: 14px;
+  color: var(--cinza-texto);
+  line-height: 1.8;
+}
+
+/* ====== CTA FINAL ====== */
+.cta-section {
+  background: linear-gradient(135deg, var(--laranja) 0%, #e85500 100%);
+  padding: 64px 40px;
+  text-align: center;
+  color: var(--branco);
+}
+.cta-section h2 { font-size: 30px; font-weight: 800; margin-bottom: 14px; }
+.cta-section p { font-size: 16px; margin-bottom: 28px; opacity: 0.95; }
+.btn-whatsapp-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--whatsapp);
+  color: #fff;
+  padding: 16px 36px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  transition: background 0.2s, transform 0.2s;
+}
+.btn-whatsapp-cta:hover { background: var(--whatsapp-hover); transform: scale(1.03); }
+.btn-whatsapp-cta svg { width: 22px; height: 22px; fill: #fff; }
+
+/* ====== FOOTER ====== */
+.footer {
+  background: var(--escuro);
+  color: #aaa;
+  padding: 48px 40px 24px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.footer-col h4 {
+  color: var(--branco);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.footer-col p, .footer-col a {
+  font-size: 13px;
+  color: #999;
+  line-height: 2;
+  display: block;
+}
+.footer-col a:hover { color: var(--laranja); }
+.footer-brand { font-size: 12px; line-height: 1.7; }
+.footer-bottom {
+  max-width: 1200px;
+  margin: 32px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  text-align: center;
+  font-size: 12px;
+  color: #666;
+}
+
+/* ====== RESPONSIVO ====== */
+@media (max-width: 768px) {
+  .header { padding: 0 20px; }
+  .header-nav {
+    display: none;
+    position: absolute;
+    top: 70px; left: 0; right: 0;
+    background: var(--escuro);
+    flex-direction: column;
+    padding: 20px;
+    gap: 16px;
+  }
+  .header-nav.open { display: flex; }
+  .menu-toggle { display: block; }
+  .hero { padding: 60px 20px; }
+  .hero h1 { font-size: 28px; }
+  .hero p { font-size: 15px; }
+  .section { padding: 50px 20px; }
+  .section-title { font-size: 24px; }
+  .diff-grid { grid-template-columns: 1fr; }
+  .servicos-grid { grid-template-columns: 1fr; }
+  .containers-grid { grid-template-columns: 1fr; }
+  .vantagens-grid { grid-template-columns: repeat(2, 1fr); }
+  .sobre-home { grid-template-columns: 1fr; gap: 32px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .cta-section { padding: 48px 20px; }
+  .cta-section h2 { font-size: 22px; }
+}
+
+/* ====== SCHEMA MARKUP (hidden) ====== */
+
+/* ===== MENU COMPACTO NA FAIXA INTERMEDIARIA =====
+   Com seis itens o cabeçalho precisa de ~969px. O hambúrguer entrava só
+   em 768px, então entre 769 e 968 o menu estourava para fora da tela.
+   Aqui ele usa o mesmo menu compacto do celular até 999px. */
+@media (min-width: 769px) and (max-width: 999px) {
+  .header { padding: 0 24px; }
+  .header-nav {
+    display: none;
+    position: absolute;
+    top: 70px; left: 0; right: 0;
+    background: var(--escuro);
+    flex-direction: column;
+    padding: 20px;
+    gap: 16px;
+  }
+  .header-nav.open { display: flex; }
+  .menu-toggle { display: block; }
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "JCA Empreendimentos",
+  "alternateName": "JCA Containers",
+  "description": "Container usado com procedência garantida e nota fiscal. Venda, locação e transformação de containers marítimos direto do Porto de Paranaguá para todo o Brasil.",
+  "url": "https://vendadecontainersusados.com.br",
+  "telephone": "+5541999388789",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Paranaguá",
+    "addressRegion": "PR",
+    "addressCountry": "BR"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "Brasil"
+  },
+  "priceRange": "$$"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Qual é o valor do frete? Vocês entregam para todo o Brasil?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os preços de frete variam conforme a localidade, distância e tabela regional. Sim, entregamos para qualquer região do Brasil. Quanto maior a distância, maior tende a ser o valor do frete. Faça sua cotação pelo WhatsApp para receber um valor atualizado."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Os containers usados possuem nota fiscal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. Todas as vendas são realizadas com emissão de nota fiscal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Os containers são novos ou usados?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Trabalhamos com containers usados, provenientes de operações logísticas, selecionados conforme estado estrutural e procedência. No mercado de containers marítimos, dificilmente há containers novos disponíveis para venda — os novos geralmente estão em circulação nos navios."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Posso usar um container usado como escritório ou almoxarifado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Com certeza. As principais empresas do país usam containers transformados como escritórios, almoxarifados, cancelas, banheiros e dormitórios. Além de ser uma alternativa prática, o custo final é bem menor do que construir do zero."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual a diferença entre container 40 DC e 40 HC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O modelo HC (High Cube) possui maior altura interna, sendo a escolha ideal quando há necessidade de mais espaço vertical para armazenar produtos ou para projetos de transformação."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quanto custa um container usado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os preços variam conforme o modelo (HC, DC, Reefer, 20 ou 40 pés), cotação do dólar, oferta e demanda, localidade de entrega e estado estrutural. Veja nossa tabela atualizada de preços em vendadecontainersusados.com.br/blog/container-usado.html ou entre em contato pelo WhatsApp."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que é um container reefer? Por que é recomendado para habitação?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O container reefer é um container refrigerado que possui poliuretano injetado de fábrica nas paredes, teto e piso. Mesmo sem a máquina de refrigeração, esse isolamento térmico e acústico já vem pronto — eliminando R$ 8.000 a R$ 15.000 que você gastaria para isolar um Dry. Por isso a JCA sempre recomenda o reefer para projetos habitáveis."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- ====== HEADER ====== -->
+<header class="header">
+  <a href="index.html">
+    <img src="assets/logo-jca-branca.webp" alt="JCA Empreendimentos" class="header-logo">
+  </a>
+  <button class="menu-toggle" onclick="document.querySelector('.header-nav').classList.toggle('open')" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="header-nav">
+    <a href="index.html" class="active">Início</a>
+    <a href="produtos.html">Produtos</a>
+    <a href="casa-container.html">Casa Container</a>
+    <a href="precos.html">Preços</a>
+    <a href="blog/index.html">Blog</a>
+    <a href="empresa.html">Empresa</a>
+    <a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais." class="btn-whatsapp-header" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Fale Conosco
+    </a>
+  </nav>
+</header>
+
+<!-- ====== HERO ====== -->
+<section class="hero">
+  <h1>Container usado direto do Porto de Paranaguá para o seu projeto</h1>
+  <p>Venda, locação e transformação de containers usados para todo o Brasil. Procedência garantida, nota fiscal e os melhores preços.</p>
+  <div class="hero-cta-row">
+    <a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20or%C3%A7amento." class="btn-hero-whatsapp" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Fazer orçamento
+    </a>
+    <a href="produtos.html" class="btn-hero-secondary">Ver produtos</a>
+  </div>
+</section>
+
+<!-- ====== CLIENTES ====== -->
+<section class="section">
+  <h2 class="section-title section-title-center">Empresas que confiam no nosso trabalho</h2>
+  <p class="section-subtitle section-subtitle-center">Atendemos desde grandes operações logísticas até empreendedores individuais.</p>
+  <div class="carrossel-wrapper">
+    <div class="carrossel-track">
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/1.Havan.webp" alt="Havan"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/2.-TCP.webp" alt="TCP"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/3.-Terin.webp" alt="Terin"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/4.-Coopavel.webp" alt="Coopavel"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/5.-BCA.webp" alt="BCA"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/6.-Fortepar.webp" alt="Fortepar"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/7.-Masterplate.webp" alt="Masterplate"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/8.-Fortesolo.webp" alt="Fortesolo"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/9.-Rotterdan.webp" alt="Rotterdan"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/10.-Adriana-Zela.webp" alt="Adriana Zela"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/11.-Big-Master.webp" alt="Big Master"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/12.Bavaresco.webp" alt="Bavaresco"></div>
+      <!-- Duplicado para loop infinito -->
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/1.Havan.webp" alt="Havan"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/2.-TCP.webp" alt="TCP"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/3.-Terin.webp" alt="Terin"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/4.-Coopavel.webp" alt="Coopavel"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/5.-BCA.webp" alt="BCA"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/6.-Fortepar.webp" alt="Fortepar"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/7.-Masterplate.webp" alt="Masterplate"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/8.-Fortesolo.webp" alt="Fortesolo"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/9.-Rotterdan.webp" alt="Rotterdan"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/10.-Adriana-Zela.webp" alt="Adriana Zela"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/11.-Big-Master.webp" alt="Big Master"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/12.Bavaresco.webp" alt="Bavaresco"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== DIFERENCIAIS ====== -->
+<div class="section-gray">
+  <section class="section">
+    <h2 class="section-title section-title-center">Por que comprar com a JCA?</h2>
+    <p class="section-subtitle section-subtitle-center">Negociação direta, sem atravessadores e com procedência garantida.</p>
+    <div class="diff-grid">
+      <div class="diff-card">
+        <img src="assets/icones-site/por-que-comprar/7.webp" alt="Procedência" style="width: 90px; height: 90px; object-fit: contain; margin: 0 auto 16px; display: block;">
+        <h3>Containers de Procedência</h3>
+        <p>Adquiridos de armadores confiáveis, com origem conhecida, documentação completa e entrega segura até você.</p>
+      </div>
+      <div class="diff-card">
+        <img src="assets/icones-site/por-que-comprar/5.webp" alt="Entrega" style="width: 90px; height: 90px; object-fit: contain; margin: 0 auto 16px; display: block;">
+        <h3>Cuidamos da Sua Entrega</h3>
+        <p>Coordenamos toda a entrega com transportadores parceiros de confiança, levando o seu container para qualquer lugar do Brasil.</p>
+      </div>
+      <div class="diff-card">
+        <img src="assets/icones-site/por-que-comprar/6.webp" alt="Melhor Preço" style="width: 90px; height: 90px; object-fit: contain; margin: 0 auto 16px; display: block;">
+        <h3>O Melhor Preço (sem riscos)</h3>
+        <p>Negociação transparente, sem atravessadores e sem taxas ocultas. Você compra ou aluga com segurança e total clareza de custos.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ====== SERVIÇOS ====== -->
+<section class="section">
+  <h2 class="section-title section-title-center">Nossos serviços</h2>
+  <p class="section-subtitle section-subtitle-center">Vendas, locações e transformações em containers marítimos usados.</p>
+  <div class="servicos-grid">
+    <div class="servico-card">
+      <img src="assets/icones-site/nossos-servicos/1.webp" alt="Venda de containers" class="servico-card-img">
+      <div class="servico-card-body">
+        <h3>Venda de containers</h3>
+        <p>Containers marítimos usados (Dry, HC, Reefer com ou sem máquina) nos mais diversos padrões. Enviamos para todo o Brasil.</p>
+        <a href="produtos.html" class="servico-link">Ver modelos &rarr;</a>
+      </div>
+    </div>
+    <div class="servico-card">
+      <img src="assets/icones-site/nossos-servicos/2.webp" alt="Locação de containers" class="servico-card-img">
+      <div class="servico-card-body">
+        <h3>Locação de containers</h3>
+        <p>Contratos flexíveis para obras, eventos e operações logísticas. Modelos Dry, HC, 20 ou 40 pés.</p>
+        <a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20sobre%20loca%C3%A7%C3%A3o%20de%20cont%C3%AAineres." class="servico-link" target="_blank" rel="noopener">Consultar &rarr;</a>
+      </div>
+    </div>
+    <div class="servico-card">
+      <img src="assets/icones-site/nossos-servicos/3.webp" alt="Transformações habitáveis" class="servico-card-img">
+      <div class="servico-card-body">
+        <h3>Transformações habitáveis</h3>
+        <p>Kitnets, escritórios, banheiros e chalés em container reefer. Do projeto à entrega, com isolamento térmico incluso. Veja a página de <a href="casa-container.html">casa container</a>, com tabela de preços e projeto 3D.</p>
+        <a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20sobre%20container%20habit%C3%A1vel." class="servico-link" target="_blank" rel="noopener">Saiba mais &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== TIPOS DE CONTÊINER ====== -->
+<div class="section-gray">
+  <section class="section">
+    <h2 class="section-title section-title-center">Escolha seu container usado</h2>
+    <p class="section-subtitle section-subtitle-center">Não importa a sua cidade ou estado. Com a gente, você recebe o seu container onde estiver.</p>
+    <div class="containers-grid">
+      <div class="container-card container-card-destaque">
+        <span class="badge-destaque">Mais procurado</span>
+        <img src="assets/icones-site/escolha-container/container-reefer.webp" alt="Container Reefer 40 usado - medidas e volume interno" class="container-card-img">
+        <span class="container-tag">Isolamento térmico</span>
+        <h3>Container Reefer 40 (com ou sem máquina)</h3>
+        <p>Isolamento térmico de alto desempenho com poliuretano injetado. Ideal para projetos habitáveis (kitnets, chalés, escritórios) e depósitos técnicos.</p>
+        <a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20gostaria%20de%20cotar%20um%20cont%C3%AAiner%20Reefer%2040." class="btn-orcamento" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" style="width:16px;height:16px;fill:#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Consultar preços
+        </a>
+      </div>
+      <div class="container-card">
+        <img src="assets/icones-site/escolha-container/container-hc-40.webp" alt="Container 40 Pés HC usado - medidas e volume interno" class="container-card-img">
+        <span class="container-tag">Mais espaço vertical</span>
+        <h3>Container 40 Pés HC (High Cube)</h3>
+        <p>Maior altura interna, ideal para quem precisa de mais espaço e versatilidade. Atende desde armazenagem até projetos personalizados.</p>
+        <a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20gostaria%20de%20cotar%20um%20cont%C3%AAiner%2040%20HC." class="btn-orcamento" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" style="width:16px;height:16px;fill:#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Orçar agora
+        </a>
+      </div>
+      <div class="container-card">
+        <img src="assets/icones-site/escolha-container/container-20.webp" alt="Container 20 Pés usado - medidas e volume interno" class="container-card-img">
+        <span class="container-tag">Compacto</span>
+        <h3>Container 20 Pés</h3>
+        <p>Ideal para canteiros de obras com espaço limitado. Excelente para escritórios de obra, almoxarifados e depósitos compactos.</p>
+        <a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20gostaria%20de%20cotar%20um%20cont%C3%AAiner%20de%2020%20p%C3%A9s." class="btn-orcamento" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" style="width:16px;height:16px;fill:#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Fazer orçamento
+        </a>
+      </div>
+      <div class="container-card">
+        <img src="assets/icones-site/escolha-container/container-dc-40.webp" alt="Container 40 Pés DC usado - medidas e volume interno" class="container-card-img">
+        <span class="container-tag">Amplo e versátil</span>
+        <h3>Container 40 Pés DC (Dry Container)</h3>
+        <p>Amplo espaço interno e excelente aproveitamento de comprimento. Indicado para armazenagem de grandes volumes e fácil acesso aos materiais.</p>
+        <a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20gostaria%20de%20cotar%20um%20cont%C3%AAiner%2040%20DC." class="btn-orcamento" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" style="width:16px;height:16px;fill:#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Consultar preço
+        </a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ====== POR QUE A JCA ====== -->
+<section class="section">
+  <h2 class="section-title section-title-center">A sua melhor escolha</h2>
+  <p class="section-subtitle section-subtitle-center">Por que empresas e empreendedores escolhem a JCA?</p>
+  <div class="vantagens-grid">
+    <div class="vantagem-item">
+      <div class="vantagem-icon">
+        <img src="assets/icones-site/melhor-escolha/icone-origem.webp" alt="Origem" style="width: 70px; height: 70px; object-fit: contain;">
+      </div>
+      <h4>Origem Garantida</h4>
+      <p>Containers do ambiente portuário, com procedência e documentação.</p>
+    </div>
+    <div class="vantagem-item">
+      <div class="vantagem-icon">
+        <img src="assets/icones-site/melhor-escolha/icone-estoque.webp" alt="Estoque" style="width: 70px; height: 70px; object-fit: contain;">
+      </div>
+      <h4>Estoque Disponível</h4>
+      <p>Negocie com quem tem container em mãos. Sem intermediários.</p>
+    </div>
+    <div class="vantagem-item">
+      <div class="vantagem-icon">
+        <img src="assets/icones-site/melhor-escolha/icone-nota-fiscal.webp" alt="Nota Fiscal" style="width: 70px; height: 70px; object-fit: contain;">
+      </div>
+      <h4>Nota Fiscal</h4>
+      <p>Compra formal, com NF, contrato e documentação adequada.</p>
+    </div>
+    <div class="vantagem-item">
+      <div class="vantagem-icon">
+        <img src="assets/icones-site/melhor-escolha/icone-entrega.webp" alt="Entrega" style="width: 70px; height: 70px; object-fit: contain;">
+      </div>
+      <h4>Entrega Nacional</h4>
+      <p>Transporte coordenado para qualquer estado do Brasil.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====== QUEM SOMOS (resumo) ====== -->
+<div class="section-gray">
+  <section class="section">
+    <div class="sobre-home">
+      <div class="sobre-home-text">
+        <h2 class="section-title">Quem somos</h2>
+        <p class="section-subtitle">Mais do que vender containers — ajudamos você a transformar aço em oportunidade.</p>
+        <p>A <strong>JCA Empreendimentos</strong> nasceu da operação logística de <strong>Paranaguá — PR</strong>, um dos principais polos portuários do Brasil.</p>
+        <p>Trabalhamos com <strong>venda, locação, reformas e projetos personalizados</strong> em containers marítimos usados, atendendo desde empresas que precisam de depósito rápido até <strong>empreendedores que querem transformar um terreno parado em renda</strong>.</p>
+        <p>Nosso diferencial é simples: <strong>consultoria honesta</strong>. A gente não empurra o container mais barato. A gente recomenda o que faz sentido pro seu projeto.</p>
+        <a href="empresa.html" class="servico-link" style="margin-top: 8px;">Conheça nossa história &rarr;</a>
+        <a href="calculadora-vila-container.html" class="servico-link" style="margin-top: 4px;">Tem um terreno parado? Simule quanto ele pode render &rarr;</a>
+      </div>
+      <div class="sobre-home-stats">
+        <div class="stat-box">
+          <div class="num">10+</div>
+          <h4>Anos de mercado</h4>
+          <p>Experiência consolidada</p>
+        </div>
+        <div class="stat-box">
+          <div class="num">48+</div>
+          <h4>Kitnets entregues</h4>
+          <p>Nos ultimos 12 meses</p>
+        </div>
+        <div class="stat-box">
+          <div class="num">BR</div>
+          <h4>Entrega nacional</h4>
+          <p>Para todo o Brasil</p>
+        </div>
+        <div class="stat-box">
+          <div class="num">100%</div>
+          <h4>Com nota fiscal</h4>
+          <p>Operação documentada</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ====== FAQ ====== -->
+<section class="section">
+  <h2 class="section-title section-title-center">Perguntas frequentes</h2>
+  <p class="section-subtitle section-subtitle-center">Tire suas dúvidas sobre como comprar, alugar ou transformar um container.</p>
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-question">Qual é o valor do frete? Vocês entregam para todo o Brasil?</button>
+      <div class="faq-answer">
+        <p>Os preços de frete variam conforme a localidade, distância e tabela regional. Sim, entregamos para qualquer região do Brasil. Quanto maior a distância, maior tende a ser o valor do frete. Faça sua cotação pelo WhatsApp para receber um valor atualizado.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Os containers possuem nota fiscal?</button>
+      <div class="faq-answer">
+        <p>Sim. Todas as vendas são realizadas com emissão de nota fiscal.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Os containers são novos ou usados?</button>
+      <div class="faq-answer">
+        <p>Trabalhamos com containers usados, provenientes de operações logísticas, selecionados conforme estado estrutural e procedência. No mercado de containers marítimos, dificilmente há containers novos disponíveis para venda — os novos geralmente estão em circulação nos navios. Desconfie de ofertas de containers novos a preço competitivo.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Posso usar um container como escritório ou almoxarifado?</button>
+      <div class="faq-answer">
+        <p>Com certeza. As principais empresas do país usam containers transformados como escritórios, almoxarifados, cancelas, banheiros e dormitórios. Além de ser uma alternativa prática, o custo final é bem menor do que construir do zero.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Qual a diferença entre container 40 DC e 40 HC?</button>
+      <div class="faq-answer">
+        <p>O modelo HC (High Cube) possui maior altura interna, sendo a escolha ideal quando há necessidade de mais espaço vertical para armazenar produtos ou para projetos de transformação.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Quanto custa um container usado?</button>
+      <div class="faq-answer">
+        <p>Os preços variam conforme o modelo (HC, DC, Reefer, 20 ou 40 pés), cotação do dólar, oferta e demanda, localidade de entrega e estado estrutural. Veja nossa <a href="blog/container-usado.html" style="color:var(--bordo);font-weight:600;text-decoration:underline;">tabela atualizada de preços de container usado</a> ou entre em contato com nossa equipe pelo WhatsApp para uma cotação personalizada.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Como funciona o orçamento?</button>
+      <div class="faq-answer">
+        <p>Simples e rápido. Clique em qualquer botão do site e você será direcionado para conversar com um de nossos consultores via WhatsApp. Em poucos minutos você recebe sua cotação.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">O que é um container reefer? Por que é recomendado para habitação?</button>
+      <div class="faq-answer">
+        <p>O container reefer é um container refrigerado que possui poliuretano injetado de fábrica nas paredes, teto e piso. Mesmo sem a máquina de refrigeração, esse isolamento térmico e acústico já vem pronto — eliminando R$ 8.000 a R$ 15.000 que você gastaria para isolar um Dry. Por isso a JCA sempre recomenda o reefer para projetos habitáveis.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== CTA FINAL ====== -->
+<section class="cta-section">
+  <h2>Precisa de um container usado?</h2>
+  <p>Nossa equipe pode indicar o modelo ideal para sua necessidade e organizar a entrega.</p>
+  <a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20or%C3%A7amento." class="btn-whatsapp-cta" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    Fale com a JCA
+  </a>
+</section>
+
+<!-- ====== FOOTER ====== -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <img src="assets/logo-jca-branca.webp" alt="JCA Empreendimentos" style="height: 36px; margin-bottom: 14px;">
+      <p class="footer-brand">JCA Empreendimentos — Venda, locação e transformação de containers usados direto do Porto de Paranaguá. Atendemos todo o Brasil com procedência garantida e nota fiscal.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Páginas</h4>
+      <a href="index.html">Início</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="casa-container.html">Casa Container</a>
+      <a href="precos.html">Preços</a>
+      <a href="empresa.html">Empresa</a>
+    </div>
+    <div class="footer-col">
+      <h4>Blog</h4>
+      <a href="blog/index.html">Artigos</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <a href="https://wa.me/5541999388789" target="_blank" rel="noopener">WhatsApp: (41) 99938-8789</a>
+      <a href="tel:+5541999388789">Telefone: (41) 99938-8789</a>
+      <p>Paranaguá — PR</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2026 JCA Empreendimentos. Todos os direitos reservados.
+  </div>
+</footer>
+
+<!-- ====== FAQ TOGGLE SCRIPT ====== -->
+<script>
+document.querySelectorAll('.faq-question').forEach(function(btn) {
+  btn.addEventListener('click', function() {
+    var item = this.parentElement;
+    var wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(i) { i.classList.remove('open'); });
+    if (!wasOpen) item.classList.add('open');
+  });
+});
+</script>
+
+<!-- ====== WHATSAPP FLUTUANTE ====== -->
+<a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp">
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<style>
+.whatsapp-float{position:fixed;bottom:24px;right:24px;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,0.25);z-index:9999;transition:transform .2s,box-shadow .2s}
+.whatsapp-float:hover{transform:scale(1.1);box-shadow:0 6px 20px rgba(0,0,0,0.3)}
+</style>
+
+<!-- ====== MODAL FORMULÁRIO BREVO ====== -->
+<div id="jca-modal-overlay" style="display:none;">
+  <div id="jca-modal">
+    <button id="jca-modal-close" aria-label="Fechar">&times;</button>
+    <div id="jca-modal-header">
+      <h3>Fale com a JCA</h3>
+      <p>Preencha para ser atendido no WhatsApp</p>
+    </div>
+    <form id="jca-lead-form">
+      <input type="text" name="nome" placeholder="Seu nome *" required>
+      <input type="email" name="email" placeholder="Seu melhor e-mail *" required>
+      <input type="tel" name="telefone" placeholder="Telefone com DDD *" required>
+      <input type="text" name="empresa" placeholder="Nome da empresa (opcional)">
+      <label class="jca-field-label">Você quer:</label>
+      <div class="jca-radio-group">
+        <label><input type="radio" name="tipo" value="Compra" required> Comprar</label>
+        <label><input type="radio" name="tipo" value="Locação"> Alugar</label>
+        <label><input type="radio" name="tipo" value="Ainda não sei"> Ainda não sei</label>
+      </div>
+      <select name="objetivo" required>
+        <option value="" disabled selected>O que pretende fazer com o container? *</option>
+        <option value="Armazenamento (obra/estoque)">Guardar materiais ou equipamentos</option>
+        <option value="Moradia (kitnet/chalé/casa)">Montar kitnet, chalé ou moradia</option>
+        <option value="Escritório/espaço comercial">Montar escritório ou espaço comercial</option>
+        <option value="Loja/quiosque/food truck">Montar loja, quiosque ou food truck</option>
+        <option value="Banheiro/vestiário">Banheiro ou vestiário</option>
+        <option value="Outro">Outro</option>
+      </select>
+      <button type="submit" id="jca-form-btn">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Enviar e falar no WhatsApp
+      </button>
+      <p class="jca-form-nota">Seus dados estão seguros. Não enviamos spam.</p>
+    </form>
+  </div>
+</div>
+
+<style>
+#jca-modal-overlay {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.6);
+  z-index: 10000; display: flex; align-items: center; justify-content: center;
+  padding: 20px; backdrop-filter: blur(3px);
+}
+#jca-modal {
+  background: #fff; border-radius: 12px; width: 100%; max-width: 440px;
+  max-height: 90vh; overflow-y: auto; position: relative;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3); animation: jcaSlideUp 0.3s ease;
+}
+@keyframes jcaSlideUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+#jca-modal-close {
+  position: absolute; top: 12px; right: 16px; background: none; border: none;
+  font-size: 28px; color: #fff; cursor: pointer; z-index: 2; line-height: 1;
+  opacity: 0.8; transition: opacity 0.2s;
+}
+#jca-modal-close:hover { opacity: 1; }
+#jca-modal-header {
+  background: linear-gradient(135deg, var(--bordo) 0%, var(--bordo-escuro) 100%);
+  padding: 24px 28px 20px; border-radius: 12px 12px 0 0;
+}
+#jca-modal-header h3 {
+  color: #fff; font-size: 20px; font-weight: 700; margin-bottom: 4px;
+}
+#jca-modal-header p {
+  color: rgba(255,255,255,0.8); font-size: 13px; font-weight: 400;
+}
+#jca-lead-form {
+  padding: 24px 28px 20px; display: flex; flex-direction: column; gap: 14px;
+}
+#jca-lead-form input[type="text"],
+#jca-lead-form input[type="email"],
+#jca-lead-form input[type="tel"],
+#jca-lead-form select {
+  width: 100%; padding: 12px 14px; border: 1.5px solid #ddd; border-radius: 8px;
+  font-family: 'Inter', sans-serif; font-size: 14px; color: #333;
+  transition: border-color 0.2s; background: #fff; outline: none;
+}
+#jca-lead-form input:focus,
+#jca-lead-form select:focus { border-color: var(--bordo); }
+#jca-lead-form select { color: #777; cursor: pointer; }
+#jca-lead-form select:valid { color: #333; }
+.jca-field-label {
+  font-size: 13px; font-weight: 600; color: #555; margin-bottom: -6px;
+}
+.jca-radio-group {
+  display: flex; gap: 16px; flex-wrap: wrap;
+}
+.jca-radio-group label {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 14px; color: #444; cursor: pointer; font-weight: 500;
+}
+.jca-radio-group input[type="radio"] {
+  accent-color: var(--bordo); width: 16px; height: 16px; cursor: pointer;
+}
+#jca-form-btn {
+  width: 100%; padding: 14px; background: var(--whatsapp); color: #fff;
+  border: none; border-radius: 8px; font-family: 'Inter', sans-serif;
+  font-size: 15px; font-weight: 700; cursor: pointer;
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  transition: background 0.2s, transform 0.1s; margin-top: 4px;
+}
+#jca-form-btn:hover { background: var(--whatsapp-hover); transform: scale(1.02); }
+#jca-form-btn:active { transform: scale(0.98); }
+#jca-form-btn:disabled { opacity: 0.6; cursor: wait; }
+.jca-form-nota {
+  text-align: center; font-size: 11px; color: #999; margin-top: -4px;
+}
+@media (max-width: 480px) {
+  #jca-modal { max-width: 100%; border-radius: 10px; }
+  #jca-lead-form { padding: 20px 20px 16px; gap: 12px; }
+  #jca-modal-header { padding: 20px 20px 16px; }
+  .jca-radio-group { gap: 12px; }
+}
+</style>
+
+<script>
+(function() {
+  var FETCH_PATH = 'brevo-submit.php';
+  var overlay = document.getElementById('jca-modal-overlay');
+  var form = document.getElementById('jca-lead-form');
+  var btn = document.getElementById('jca-form-btn');
+  var closeBtn = document.getElementById('jca-modal-close');
+  var pendingUrl = '';
+
+  // --- Fallback localStorage: nunca mais perde lead ---
+  function salvarLocal(data) {
+    try {
+      var p = JSON.parse(localStorage.getItem('jca_leads') || '[]');
+      data._ts = Date.now();
+      p.push(data);
+      localStorage.setItem('jca_leads', JSON.stringify(p));
+    } catch(e) {}
+  }
+  function removerLocal(email) {
+    try {
+      var p = JSON.parse(localStorage.getItem('jca_leads') || '[]');
+      p = p.filter(function(l) { return l.email !== email; });
+      if (p.length) localStorage.setItem('jca_leads', JSON.stringify(p));
+      else localStorage.removeItem('jca_leads');
+    } catch(e) {}
+  }
+  function reenviarPendentes() {
+    try {
+      var p = JSON.parse(localStorage.getItem('jca_leads') || '[]');
+      if (!p.length) return;
+      var agora = Date.now();
+      p.forEach(function(lead) {
+        if (agora - lead._ts > 7 * 86400000) { removerLocal(lead.email); return; }
+        var payload = { nome: lead.nome, email: lead.email, telefone: lead.telefone, empresa: lead.empresa, tipo: lead.tipo, objetivo: lead.objetivo, pagina: lead.pagina || '' };
+        fetch(FETCH_PATH, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload), keepalive: true })
+        .then(function(r) { if (r.ok) removerLocal(lead.email); })
+        .catch(function() {});
+      });
+    } catch(e) {}
+  }
+  reenviarPendentes();
+
+  // Intercepta todos os links de WhatsApp
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('a[href*="wa.me"]');
+    if (!link) return;
+    e.preventDefault();
+    pendingUrl = link.href;
+    overlay.style.display = 'flex';
+    form.reset();
+    // Foco no primeiro campo
+    setTimeout(function() { form.querySelector('input[name="nome"]').focus(); }, 100);
+  });
+
+  // Fechar modal
+  closeBtn.addEventListener('click', function() { overlay.style.display = 'none'; });
+  overlay.addEventListener('click', function(e) {
+    if (e.target === overlay) overlay.style.display = 'none';
+  });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') overlay.style.display = 'none';
+  });
+
+  // Enviar formulário
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    btn.disabled = true;
+    btn.textContent = 'Enviando...';
+
+    var data = {
+      nome: form.nome.value.trim(),
+      email: form.email.value.trim(),
+      telefone: form.telefone.value.trim(),
+      empresa: form.empresa.value.trim(),
+      tipo: form.tipo ? form.tipo.value : '',
+      objetivo: form.objetivo.value,
+      pagina: 'home'
+    };
+
+    var whatsappSvg = '<svg viewBox="0 0 24 24" width="20" height="20" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>';
+
+    function resetBtn() {
+      btn.disabled = false;
+      btn.innerHTML = whatsappSvg + ' Enviar e falar no WhatsApp';
+    }
+
+    function irParaWhatsApp() {
+      overlay.style.display = 'none';
+      resetBtn();
+      window.location.href = pendingUrl;
+    }
+
+    salvarLocal(data);
+
+    var timeout = setTimeout(function() {
+      console.warn('[JCA] Timeout 5s — redirecionando pro WhatsApp');
+      irParaWhatsApp();
+    }, 5000);
+
+    fetch(FETCH_PATH, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data),
+      keepalive: true
+    })
+    .then(function(r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    })
+    .then(function(result) {
+      clearTimeout(timeout);
+      removerLocal(data.email);
+      console.log('[JCA] Lead salvo na Brevo:', result);
+      irParaWhatsApp();
+    })
+    .catch(function(err) {
+      clearTimeout(timeout);
+      console.error('[JCA] Erro ao salvar lead:', err);
+      irParaWhatsApp();
+    });
+  });
+})();
+</script>
+
+</body>
+</html>

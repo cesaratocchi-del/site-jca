@@ -1,0 +1,50 @@
+name: Publicar site
+
+# Todo push na main dispara, mas o job so roda depois que o Cesar aprovar
+# no ambiente "producao" (Settings > Environments > Required reviewers).
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:   # reenviar TUDO na mao (Actions > Publicar site > Run)
+
+concurrency:
+  group: deploy-site
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment: producao
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Subir por FTPS (so o que mudou)
+        env:
+          FTP_HOST: br.brasil127-3783.com.br
+          FTP_USUARIO: ${{ secrets.FTP_USUARIO }}
+          FTP_SENHA: ${{ secrets.FTP_SENHA }}
+          FTP_DESTINO: public_html
+          ANTES: ${{ github.event_name == 'push' && github.event.before || '' }}
+          DEPOIS: ${{ github.sha }}
+        run: python .github/deploy/subir.py
+
+      - name: Guardar backup do que estava no ar
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: backup-do-ar-${{ github.run_number }}
+          path: _backup-do-ar/
+          if-no-files-found: ignore
+          retention-days: 90
+
+      - name: Conferir no ar
+        run: python .github/deploy/conferir.py

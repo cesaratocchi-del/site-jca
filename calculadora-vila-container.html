@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora: quanto rende uma vila container? — JCA</title>
+<meta name="description" content="Descubra em 30 segundos quanto seu terreno pode render com kitnets container. Simulação gratuita com números reais de investimento e retorno.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="canonical" href="https://vendadecontainersusados.com.br/calculadora-vila-container.html">
+<meta property="og:title" content="Calculadora: quanto rende uma vila container no seu terreno?">
+<meta property="og:description" content="Descubra em 30 segundos quanto seu terreno pode render com kitnets container. Simulação gratuita com números reais.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vendadecontainersusados.com.br/calculadora-vila-container.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; color: #333; background: #fff; line-height: 1.6; }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+
+:root {
+  --laranja: #FF6600;
+  --bordo: #8C1414;
+  --bordo-escuro: #6B0F0F;
+  --branco: #FFFFFF;
+  --cinza-claro: #F5F5F5;
+  --cinza-texto: #555;
+  --escuro: #1a1a1a;
+  --whatsapp: #25D366;
+  --whatsapp-hover: #1EBE57;
+}
+
+.header { background: var(--escuro); padding: 0 40px; display: flex; align-items: center; justify-content: space-between; height: 70px; position: sticky; top: 0; z-index: 1000; }
+.header-logo { height: 44px; }
+.header-nav { display: flex; align-items: center; gap: 32px; }
+.header-nav a { color: var(--branco); font-size: 14px; font-weight: 500; transition: color 0.2s; letter-spacing: 0.3px; }
+.header-nav a:hover { color: var(--laranja); }
+.btn-whatsapp-header { background: var(--whatsapp); color: var(--branco) !important; padding: 10px 20px; border-radius: 6px; font-weight: 600; font-size: 13px; display: flex; align-items: center; gap: 8px; transition: background 0.2s; }
+.btn-whatsapp-header:hover { background: var(--whatsapp-hover); }
+.btn-whatsapp-header svg { width: 18px; height: 18px; fill: #fff; }
+.menu-toggle { display: none; background: none; border: none; cursor: pointer; }
+.menu-toggle span { display: block; width: 24px; height: 2px; background: #fff; margin: 5px 0; transition: 0.3s; }
+
+.hero-calc {
+  background: linear-gradient(135deg, var(--bordo) 0%, var(--bordo-escuro) 100%);
+  padding: 56px 40px 48px;
+  text-align: center;
+  color: var(--branco);
+}
+.hero-calc h1 { font-size: 34px; font-weight: 800; margin-bottom: 10px; max-width: 700px; margin-left: auto; margin-right: auto; }
+.hero-calc p { font-size: 16px; max-width: 550px; margin: 0 auto; opacity: 0.9; }
+
+.calc-wrapper {
+  max-width: 680px;
+  margin: -32px auto 0;
+  padding: 0 20px 64px;
+  position: relative;
+  z-index: 2;
+}
+
+/* STEP CONTAINER */
+.calc-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.12);
+  overflow: hidden;
+}
+
+.calc-step { display: none; padding: 40px 36px; }
+.calc-step.active { display: block; }
+
+.calc-step h2 {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--bordo);
+  margin-bottom: 6px;
+}
+.calc-step .step-sub {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 28px;
+}
+
+.calc-progress {
+  height: 4px;
+  background: #eee;
+}
+.calc-progress-bar {
+  height: 100%;
+  background: var(--laranja);
+  transition: width 0.4s ease;
+}
+
+/* FORM FIELDS */
+.calc-field { margin-bottom: 20px; }
+.calc-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 6px;
+}
+.calc-field input, .calc-field select {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1.5px solid #ddd;
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  color: #333;
+  outline: none;
+  transition: border-color 0.2s;
+  background: #fff;
+}
+.calc-field input:focus, .calc-field select:focus { border-color: var(--bordo); }
+.calc-field select { cursor: pointer; color: #777; }
+.calc-field select:valid { color: #333; }
+.calc-field .field-hint {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+/* RADIO OPTIONS */
+.calc-options { display: flex; gap: 12px; flex-wrap: wrap; }
+.calc-option {
+  flex: 1;
+  min-width: 140px;
+  padding: 16px;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s;
+}
+.calc-option:hover { border-color: #ccc; }
+.calc-option.selected { border-color: var(--bordo); background: #fdf5f5; }
+.calc-option .opt-label { font-size: 14px; font-weight: 700; color: #333; }
+.calc-option .opt-desc { font-size: 12px; color: #888; margin-top: 4px; }
+.calc-option input { display: none; }
+
+/* BUTTONS */
+.calc-btn {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 8px;
+}
+.calc-btn-primary {
+  background: var(--laranja);
+  color: #fff;
+}
+.calc-btn-primary:hover { background: #e85500; transform: scale(1.01); }
+.calc-btn-primary:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+.calc-btn-secondary {
+  background: transparent;
+  color: var(--bordo);
+  margin-top: 12px;
+  font-size: 13px;
+}
+.calc-btn-secondary:hover { text-decoration: underline; }
+.calc-btn-whatsapp {
+  background: var(--whatsapp);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.calc-btn-whatsapp:hover { background: var(--whatsapp-hover); transform: scale(1.02); }
+.calc-btn-whatsapp svg { width: 20px; height: 20px; fill: #fff; }
+
+/* RESULTS */
+.result-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 24px 0;
+}
+.result-box {
+  background: var(--cinza-claro);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+}
+.result-box .rb-label { font-size: 12px; color: #888; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600; }
+.result-box .rb-value { font-size: 28px; font-weight: 800; color: var(--bordo); margin-top: 4px; }
+.result-box .rb-detail { font-size: 12px; color: #aaa; margin-top: 2px; }
+.result-box.highlight { background: linear-gradient(135deg, var(--bordo) 0%, var(--bordo-escuro) 100%); }
+.result-box.highlight .rb-label { color: rgba(255,255,255,0.7); }
+.result-box.highlight .rb-value { color: #fff; }
+.result-box.highlight .rb-detail { color: rgba(255,255,255,0.6); }
+
+.result-table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 14px; }
+.result-table td { padding: 10px 12px; border-bottom: 1px solid #eee; }
+.result-table td:first-child { color: #777; }
+.result-table td:last-child { text-align: right; font-weight: 600; color: #333; }
+
+.result-disclaimer {
+  font-size: 12px;
+  color: #aaa;
+  text-align: center;
+  margin-top: 20px;
+  line-height: 1.5;
+}
+
+/* LEAD CAPTURE STEP */
+.lead-form-inline { display: flex; flex-direction: column; gap: 14px; }
+.lead-form-inline input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1.5px solid #ddd;
+  border-radius: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  color: #333;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.lead-form-inline input:focus { border-color: var(--bordo); }
+.lead-privacy { font-size: 11px; color: #aaa; text-align: center; margin-top: 4px; }
+
+.footer { background: var(--escuro); color: #aaa; padding: 48px 40px 24px; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; max-width: 1200px; margin: 0 auto; }
+.footer-col h4 { color: var(--branco); font-size: 14px; font-weight: 700; margin-bottom: 16px; text-transform: uppercase; letter-spacing: 0.5px; }
+.footer-col p, .footer-col a { font-size: 13px; color: #999; line-height: 2; display: block; }
+.footer-col a:hover { color: var(--laranja); }
+.footer-brand { font-size: 12px; line-height: 1.7; }
+.footer-bottom { max-width: 1200px; margin: 32px auto 0; padding-top: 20px; border-top: 1px solid #333; text-align: center; font-size: 12px; color: #666; }
+
+@media (max-width: 768px) {
+  .header { padding: 0 20px; }
+  .header-nav { display: none; position: absolute; top: 70px; left: 0; right: 0; background: var(--escuro); flex-direction: column; padding: 20px; gap: 16px; }
+  .header-nav.open { display: flex; }
+  .menu-toggle { display: block; }
+  .hero-calc { padding: 44px 20px 40px; }
+  .hero-calc h1 { font-size: 24px; }
+  .calc-step { padding: 28px 20px; }
+  .calc-options { flex-direction: column; }
+  .result-grid { grid-template-columns: 1fr; }
+  .result-box .rb-value { font-size: 24px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* ===== MENU COMPACTO NA FAIXA INTERMEDIARIA =====
+   Com seis itens o cabeçalho precisa de ~969px. O hambúrguer entrava só
+   em 768px, então entre 769 e 968 o menu estourava para fora da tela.
+   Aqui ele usa o mesmo menu compacto do celular até 999px. */
+@media (min-width: 769px) and (max-width: 999px) {
+  .header { padding: 0 24px; }
+  .header-nav {
+    display: none;
+    position: absolute;
+    top: 70px; left: 0; right: 0;
+    background: var(--escuro);
+    flex-direction: column;
+    padding: 20px;
+    gap: 16px;
+  }
+  .header-nav.open { display: flex; }
+  .menu-toggle { display: block; }
+}
+</style>
+</head>
+<body>
+
+<!-- ====== HEADER ====== -->
+<header class="header">
+  <a href="index.html">
+    <img src="assets/logo-jca-branca.webp" alt="JCA Empreendimentos" class="header-logo">
+  </a>
+  <button class="menu-toggle" onclick="document.querySelector('.header-nav').classList.toggle('open')" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="header-nav">
+    <a href="index.html">Início</a>
+    <a href="produtos.html">Produtos</a>
+    <a href="casa-container.html">Casa Container</a>
+    <a href="precos.html">Preços</a>
+    <a href="blog/index.html">Blog</a>
+    <a href="empresa.html">Empresa</a>
+    <a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais." class="btn-whatsapp-header" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Fale Conosco
+    </a>
+  </nav>
+</header>
+
+<!-- ====== HERO ====== -->
+<section class="hero-calc">
+  <h1>Quanto seu terreno pode render com kitnets container?</h1>
+  <p>Descubra em 30 segundos. Simulação gratuita com números reais.</p>
+</section>
+
+<!-- ====== CALCULADORA ====== -->
+<div class="calc-wrapper">
+  <div class="calc-card">
+    <div class="calc-progress"><div class="calc-progress-bar" id="progressBar" style="width: 25%"></div></div>
+
+    <!-- STEP 1: TERRENO -->
+    <div class="calc-step active" id="step1">
+      <h2>Seu terreno</h2>
+      <p class="step-sub">Passo 1 de 4</p>
+
+      <div class="calc-field">
+        <label for="area">Área do terreno (m²)</label>
+        <input type="number" id="area" placeholder="Ex: 500" min="100" max="10000" required>
+        <p class="field-hint">A partir de 200 m² já é possível montar uma vila pequena.</p>
+      </div>
+
+      <div class="calc-field">
+        <label>Seu terreno tem acesso a:</label>
+        <div class="calc-options" id="infraOpts">
+          <label class="calc-option selected" onclick="selectOption(this)">
+            <input type="radio" name="infra" value="completo" checked>
+            <div class="opt-label">Água + Luz + Esgoto</div>
+            <div class="opt-desc">Infraestrutura completa</div>
+          </label>
+          <label class="calc-option" onclick="selectOption(this)">
+            <input type="radio" name="infra" value="parcial">
+            <div class="opt-label">Parcial</div>
+            <div class="opt-desc">Falta 1 ou mais itens</div>
+          </label>
+          <label class="calc-option" onclick="selectOption(this)">
+            <input type="radio" name="infra" value="nenhum">
+            <div class="opt-label">Nenhum</div>
+            <div class="opt-desc">Terreno sem infraestrutura</div>
+          </label>
+        </div>
+      </div>
+
+      <button class="calc-btn calc-btn-primary" onclick="goStep(2)">Continuar</button>
+    </div>
+
+    <!-- STEP 2: ACABAMENTO -->
+    <div class="calc-step" id="step2">
+      <h2>Acabamento</h2>
+      <p class="step-sub">Passo 2 de 4</p>
+
+      <div class="calc-field">
+        <label>Nível de acabamento desejado:</label>
+        <div class="calc-options" id="acabOpts">
+          <label class="calc-option" onclick="selectOption(this)">
+            <input type="radio" name="acabamento" value="basico">
+            <div class="opt-label">Básico</div>
+            <div class="opt-desc">Cimentício, pintura, chuveiro</div>
+          </label>
+          <label class="calc-option selected" onclick="selectOption(this)">
+            <input type="radio" name="acabamento" value="medio" checked>
+            <div class="opt-label">Médio</div>
+            <div class="opt-desc">Vinílico, granito, mobília</div>
+          </label>
+          <label class="calc-option" onclick="selectOption(this)">
+            <input type="radio" name="acabamento" value="alto">
+            <div class="opt-label">Médio-alto</div>
+            <div class="opt-desc">Porcelanato, planejados, ar</div>
+          </label>
+        </div>
+      </div>
+
+      <div class="calc-field">
+        <label for="cidade">Cidade / Região</label>
+        <select id="cidade" required>
+          <option value="" disabled selected>Selecione a região</option>
+          <option value="curitiba">Curitiba e região metropolitana</option>
+          <option value="litoral-pr">Litoral do Paraná</option>
+          <option value="interior-pr">Interior do Paraná</option>
+          <option value="sc">Santa Catarina</option>
+          <option value="sp">São Paulo</option>
+          <option value="outro">Outro estado</option>
+        </select>
+      </div>
+
+      <button class="calc-btn calc-btn-primary" onclick="goStep(3)">Continuar</button>
+      <button class="calc-btn calc-btn-secondary" onclick="goStep(1)">Voltar</button>
+    </div>
+
+    <!-- STEP 3: DADOS DO LEAD -->
+    <div class="calc-step" id="step3">
+      <h2>Quase lá — seus dados</h2>
+      <p class="step-sub">Passo 3 de 4 — preencha para ver o resultado</p>
+
+      <div class="lead-form-inline">
+        <input type="text" id="leadNome" placeholder="Seu nome *" required>
+        <input type="email" id="leadEmail" placeholder="Seu melhor e-mail *" required>
+        <input type="tel" id="leadTel" placeholder="Telefone com DDD *" required>
+      </div>
+      <p class="lead-privacy">Seus dados estão seguros. Não enviamos spam.</p>
+
+      <button class="calc-btn calc-btn-primary" onclick="calcular()" id="btnCalc">Ver resultado</button>
+      <button class="calc-btn calc-btn-secondary" onclick="goStep(2)">Voltar</button>
+    </div>
+
+    <!-- STEP 4: RESULTADO -->
+    <div class="calc-step" id="step4">
+      <h2>Resultado da simulação</h2>
+      <p class="step-sub" id="resultSub"></p>
+
+      <div class="result-grid">
+        <div class="result-box">
+          <div class="rb-label">Kitnets possíveis</div>
+          <div class="rb-value" id="resKitnets">—</div>
+          <div class="rb-detail" id="resContainers">—</div>
+        </div>
+        <div class="result-box highlight">
+          <div class="rb-label">Receita mensal estimada</div>
+          <div class="rb-value" id="resReceita">—</div>
+          <div class="rb-detail" id="resAnual">—</div>
+        </div>
+        <div class="result-box">
+          <div class="rb-label">Investimento estimado</div>
+          <div class="rb-value" id="resInvest">—</div>
+          <div class="rb-detail">containers + obra + acabamento</div>
+        </div>
+        <div class="result-box highlight">
+          <div class="rb-label">Retorno estimado</div>
+          <div class="rb-value" id="resRetorno">—</div>
+          <div class="rb-detail">para recuperar o investimento</div>
+        </div>
+      </div>
+
+      <table class="result-table">
+        <tr><td>Containers reefer 40'</td><td id="detContainers">—</td></tr>
+        <tr><td>Kitnets por container</td><td>2</td></tr>
+        <tr><td>Área por kitnet</td><td>~14 m²</td></tr>
+        <tr><td>Acabamento</td><td id="detAcab">—</td></tr>
+        <tr><td>Aluguel estimado / kitnet</td><td id="detAluguel">—</td></tr>
+        <tr><td>Prazo de obra estimado</td><td id="detPrazo">—</td></tr>
+      </table>
+
+      <p class="result-disclaimer">Simulação baseada em dados reais de projetos JCA (abril 2026). Valores podem variar conforme terreno, cidade e especificações do projeto. Para um orçamento preciso, fale com nossa equipe.</p>
+
+      <a id="btnWhatsapp" href="#" class="calc-btn calc-btn-whatsapp" target="_blank" rel="noopener" style="text-align:center; margin-top: 20px;">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Quero um orçamento detalhado
+      </a>
+
+      <a href="blog/vila-container-empreendimento.html" style="display:block; text-align:center; margin-top:16px; font-size:13px; color:var(--bordo); font-weight:600;">Ler artigo completo: Vila container do zero &rarr;</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- ====== FOOTER ====== -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <img src="assets/logo-jca-branca.webp" alt="JCA Empreendimentos" style="height: 36px; margin-bottom: 14px;">
+      <p class="footer-brand">JCA Empreendimentos — Venda, locação e transformação de containers usados direto do Porto de Paranaguá. Atendemos todo o Brasil com procedência garantida e nota fiscal.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Páginas</h4>
+      <a href="index.html">Início</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="casa-container.html">Casa Container</a>
+      <a href="precos.html">Preços</a>
+      <a href="empresa.html">Empresa</a>
+    </div>
+    <div class="footer-col">
+      <h4>Blog</h4>
+      <a href="blog/index.html">Artigos</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <a href="https://wa.me/5541999388789" target="_blank" rel="noopener">WhatsApp: (41) 99938-8789</a>
+      <a href="tel:+5541999388789">Telefone: (41) 99938-8789</a>
+      <p>Paranaguá — PR</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2026 JCA Empreendimentos. Todos os direitos reservados.
+  </div>
+</footer>
+
+<!-- ====== WHATSAPP FLUTUANTE ====== -->
+<a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20vim%20pela%20calculadora%20de%20vila%20container%20e%20gostaria%20de%20saber%20mais." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp">
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<style>
+.whatsapp-float{position:fixed;bottom:24px;right:24px;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,0.25);z-index:9999;transition:transform .2s,box-shadow .2s}
+.whatsapp-float:hover{transform:scale(1.1);box-shadow:0 6px 20px rgba(0,0,0,0.3)}
+</style>
+
+<script>
+(function(){
+  var FETCH_PATH = 'brevo-submit.php';
+
+  function selectOption(el) {
+    var parent = el.closest('.calc-options');
+    parent.querySelectorAll('.calc-option').forEach(function(o){ o.classList.remove('selected'); });
+    el.classList.add('selected');
+    el.querySelector('input').checked = true;
+  }
+  window.selectOption = selectOption;
+
+  function goStep(n) {
+    // Validation
+    if (n === 2) {
+      var area = document.getElementById('area').value;
+      if (!area || area < 100) { document.getElementById('area').focus(); return; }
+    }
+    if (n === 3) {
+      var cidade = document.getElementById('cidade').value;
+      if (!cidade) { document.getElementById('cidade').focus(); return; }
+    }
+
+    document.querySelectorAll('.calc-step').forEach(function(s){ s.classList.remove('active'); });
+    document.getElementById('step' + n).classList.add('active');
+    document.getElementById('progressBar').style.width = (n * 25) + '%';
+    window.scrollTo({ top: document.querySelector('.calc-wrapper').offsetTop - 100, behavior: 'smooth' });
+  }
+  window.goStep = goStep;
+
+  // Pricing data (April 2026)
+  var REEFER_PRICE_MIN = 17000;
+  var REEFER_PRICE_MAX = 22000;
+  var REEFER_PRICE_AVG = 19500;
+  // Per-container finishing costs
+  var ACABAMENTO = {
+    basico:  { custoMin: 12000, custoMax: 18000, aluguelMin: 700,  aluguelMax: 900,  label: 'Básico' },
+    medio:   { custoMin: 22000, custoMax: 30000, aluguelMin: 1000, aluguelMax: 1500, label: 'Médio' },
+    alto:    { custoMin: 32000, custoMax: 42000, aluguelMin: 1500, aluguelMax: 2000, label: 'Médio-alto' }
+  };
+  // Region multiplier
+  var REGIAO = {
+    'curitiba':    { mult: 1.0,  label: 'Curitiba e região' },
+    'litoral-pr':  { mult: 0.85, label: 'Litoral do Paraná' },
+    'interior-pr': { mult: 0.9,  label: 'Interior do Paraná' },
+    'sc':          { mult: 1.05, label: 'Santa Catarina' },
+    'sp':          { mult: 1.15, label: 'São Paulo' },
+    'outro':       { mult: 1.0,  label: 'Outro estado' }
+  };
+
+  function fmt(n) {
+    return 'R$ ' + Math.round(n).toLocaleString('pt-BR');
+  }
+
+  window.calcular = function() {
+    var nome = document.getElementById('leadNome').value.trim();
+    var email = document.getElementById('leadEmail').value.trim();
+    var tel = document.getElementById('leadTel').value.trim();
+    if (!nome || !email || !tel) { return; }
+
+    var btn = document.getElementById('btnCalc');
+    btn.disabled = true; btn.textContent = 'Calculando...';
+
+    // Gather inputs
+    var area = parseInt(document.getElementById('area').value);
+    var infra = document.querySelector('input[name="infra"]:checked').value;
+    var acab = document.querySelector('input[name="acabamento"]:checked').value;
+    var cidade = document.getElementById('cidade').value;
+    var reg = REGIAO[cidade] || REGIAO['outro'];
+    var ac = ACABAMENTO[acab];
+
+    // Calculate containers that fit
+    // Each container occupies ~35m² (footprint + circulation)
+    // Reserve 30% for circulation, parking, setbacks
+    var usableArea = area * 0.55; // 55% usable after setbacks + circulation
+    var footprintPerContainer = 12.19 * 2.44; // ~29.7 m²
+    var containersMax = Math.floor(usableArea / (footprintPerContainer + 8)); // +8 for spacing
+    if (containersMax < 1) containersMax = 1;
+    if (containersMax > 20) containersMax = 20;
+
+    var kitnets = containersMax * 2;
+    var aluguelMed = Math.round(((ac.aluguelMin + ac.aluguelMax) / 2) * reg.mult);
+    var receitaMensal = kitnets * aluguelMed;
+    var receitaAnual = receitaMensal * 12;
+
+    // Investment
+    var infraCost = infra === 'completo' ? 0 : (infra === 'parcial' ? 15000 : 40000);
+    var containerCost = containersMax * REEFER_PRICE_AVG;
+    var acabCost = containersMax * ((ac.custoMin + ac.custoMax) / 2);
+    var projetoCost = 8000 + (containersMax * 1500); // project + foundation
+    var transporteCost = containersMax * 3500;
+    var investTotal = containerCost + acabCost + projetoCost + transporteCost + infraCost;
+
+    // Payback
+    var paybackMeses = Math.ceil(investTotal / receitaMensal);
+
+    // Prazo de obra
+    var prazoObra = containersMax <= 2 ? '1 a 2 meses' : (containersMax <= 5 ? '2 a 4 meses' : '4 a 6 meses');
+
+    // Fill results
+    document.getElementById('resKitnets').textContent = kitnets;
+    document.getElementById('resContainers').textContent = containersMax + ' containers reefer 40\'';
+    document.getElementById('resReceita').textContent = fmt(receitaMensal);
+    document.getElementById('resAnual').textContent = fmt(receitaAnual) + '/ano';
+    document.getElementById('resInvest').textContent = fmt(investTotal);
+    document.getElementById('resRetorno').textContent = paybackMeses + ' meses';
+    document.getElementById('resultSub').textContent = 'Terreno de ' + area + ' m² — ' + reg.label;
+
+    document.getElementById('detContainers').textContent = containersMax;
+    document.getElementById('detAcab').textContent = ac.label;
+    document.getElementById('detAluguel').textContent = fmt(aluguelMed);
+    document.getElementById('detPrazo').textContent = prazoObra;
+
+    // WhatsApp link
+    var wppMsg = 'Olá, fiz a simulação no site. Tenho um terreno de ' + area + 'm² em ' + reg.label + '. A calculadora mostrou ' + kitnets + ' kitnets com receita de ' + fmt(receitaMensal) + '/mês. Quero um orçamento detalhado.';
+    document.getElementById('btnWhatsapp').href = 'https://wa.me/5541999388789?text=' + encodeURIComponent(wppMsg);
+
+    // Send lead to Brevo
+    var data = {
+      nome: nome,
+      email: email,
+      telefone: tel,
+      empresa: '',
+      tipo: 'Compra',
+      objetivo: 'Moradia (kitnet/chalé/casa)',
+      pagina: 'calculadora-vila-container',
+      terreno_m2: area,
+      cidade: cidade,
+      acabamento: acab,
+      kitnets_simuladas: kitnets,
+      receita_simulada: receitaMensal
+    };
+
+    fetch(FETCH_PATH, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data),
+      keepalive: true
+    }).catch(function(){});
+
+    // Go to result
+    btn.disabled = false; btn.textContent = 'Ver resultado';
+    goStep(4);
+  };
+})();
+</script>
+
+</body>
+</html>

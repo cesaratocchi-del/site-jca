@@ -1,0 +1,3 @@
+# Guarda os bytes exatamente como estao. Sem conversao de quebra de linha:
+# o que sobe tem que ser identico ao arquivo local (conferencia por hash).
+* -text

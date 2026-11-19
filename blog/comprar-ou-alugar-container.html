@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comprar ou alugar container: qual a melhor opção? — JCA</title>
+<meta name="description" content="Comprar ou alugar container? Depende do uso, do prazo e da conta que você faz. Veja o checklist com 5 perguntas que revelam a melhor opção pro seu caso.">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="canonical" href="https://vendadecontainersusados.com.br/blog/comprar-ou-alugar-container.html">
+<meta property="og:title" content="Comprar ou alugar container: qual a melhor opção para o seu caso?">
+<meta property="og:description" content="Comprar ou alugar container? Depende do uso, do prazo e da conta que você faz. Veja o checklist com 5 perguntas que revelam a melhor opção pro seu caso.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vendadecontainersusados.com.br/blog/comprar-ou-alugar-container.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; color: #333; background: #fff; line-height: 1.6; }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+
+:root {
+  --laranja: #FF6600;
+  --bordo: #8C1414;
+  --bordo-escuro: #6B0F0F;
+  --branco: #FFFFFF;
+  --cinza-claro: #F5F5F5;
+  --cinza-texto: #555;
+  --escuro: #1a1a1a;
+  --whatsapp: #25D366;
+  --whatsapp-hover: #1EBE57;
+}
+
+/* ====== HEADER ====== */
+.header {
+  background: var(--escuro);
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.header-logo { height: 44px; }
+.header-nav { display: flex; align-items: center; gap: 32px; }
+.header-nav a {
+  color: var(--branco);
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s;
+  letter-spacing: 0.3px;
+}
+.header-nav a:hover { color: var(--laranja); }
+.header-nav a.active { color: var(--laranja); }
+.btn-whatsapp-header {
+  background: var(--whatsapp);
+  color: var(--branco) !important;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.2s;
+}
+.btn-whatsapp-header:hover { background: var(--whatsapp-hover); }
+.btn-whatsapp-header svg { width: 18px; height: 18px; fill: #fff; }
+.menu-toggle { display: none; background: none; border: none; cursor: pointer; }
+.menu-toggle span { display: block; width: 24px; height: 2px; background: #fff; margin: 5px 0; transition: 0.3s; }
+
+/* ====== HERO ====== */
+.hero {
+  background: linear-gradient(135deg, var(--bordo) 0%, var(--bordo-escuro) 100%);
+  padding: 64px 40px;
+  text-align: center;
+  color: var(--branco);
+}
+.hero h1 { font-size: 38px; font-weight: 800; margin-bottom: 12px; max-width: 800px; margin-left: auto; margin-right: auto; }
+.hero p { font-size: 17px; max-width: 650px; margin: 0 auto; opacity: 0.9; }
+
+/* ====== ARTICLE ====== */
+.article-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 48px 40px 64px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #333;
+}
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--bordo);
+  margin-bottom: 32px;
+  transition: gap 0.2s;
+}
+.back-link:hover { gap: 10px; color: var(--laranja); }
+
+.article-container p {
+  margin-bottom: 20px;
+}
+.article-container .blog-img {
+  margin: 32px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+.article-container .blog-img img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+}
+.article-container .blog-img figcaption {
+  font-size: 13px;
+  color: #888;
+  text-align: center;
+  margin-top: 8px;
+}
+.article-container .internal-link {
+  color: var(--bordo);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.article-container .internal-link:hover {
+  color: var(--laranja);
+}
+.article-container h2 {
+  color: var(--bordo);
+  font-size: 28px;
+  font-weight: 800;
+  margin-top: 48px;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+.article-container h3 {
+  color: #333;
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 36px;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+.article-container strong {
+  color: var(--bordo);
+}
+.article-container blockquote,
+.article-container .italic-quote {
+  border-left: 4px solid var(--laranja);
+  padding-left: 20px;
+  color: #555;
+  font-style: italic;
+  margin: 24px 0;
+}
+.article-container hr {
+  border: none;
+  border-top: 1px solid #e5e5e5;
+  margin: 40px 0;
+}
+.article-container ul {
+  margin-bottom: 20px;
+  padding-left: 24px;
+}
+.article-container ul li {
+  margin-bottom: 8px;
+}
+
+/* ====== TABLES ====== */
+.table-wrapper {
+  overflow-x: auto;
+  margin: 24px 0;
+  -webkit-overflow-scrolling: touch;
+}
+.article-container table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.article-container table thead th {
+  background: var(--bordo);
+  color: #fff;
+  font-weight: 700;
+  padding: 14px 16px;
+  text-align: left;
+  font-size: 14px;
+}
+.article-container table tbody td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e5e5;
+}
+.article-container table tbody tr:nth-child(even) {
+  background: #f9f9f9;
+}
+.article-container table tbody tr:hover {
+  background: #f0f0f0;
+}
+
+/* ====== CTA ====== */
+.cta-section {
+  background: linear-gradient(135deg, var(--laranja) 0%, #e85500 100%);
+  padding: 64px 40px;
+  text-align: center;
+  color: var(--branco);
+}
+.cta-section h2 { font-size: 30px; font-weight: 800; margin-bottom: 14px; }
+.cta-section p { font-size: 16px; margin-bottom: 28px; opacity: 0.95; max-width: 600px; margin-left: auto; margin-right: auto; }
+.btn-whatsapp-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--whatsapp);
+  color: #fff;
+  padding: 16px 36px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  transition: background 0.2s, transform 0.2s;
+}
+.btn-whatsapp-cta:hover { background: var(--whatsapp-hover); transform: scale(1.03); }
+.btn-whatsapp-cta svg { width: 22px; height: 22px; fill: #fff; }
+
+.back-link-bottom {
+  display: block;
+  text-align: center;
+  padding: 32px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--bordo);
+  transition: color 0.2s;
+}
+.back-link-bottom:hover { color: var(--laranja); }
+
+/* ====== FOOTER ====== */
+.footer {
+  background: var(--escuro);
+  color: #aaa;
+  padding: 48px 40px 24px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.footer-col h4 {
+  color: var(--branco);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.footer-col p, .footer-col a {
+  font-size: 13px;
+  color: #999;
+  line-height: 2;
+  display: block;
+}
+.footer-col a:hover { color: var(--laranja); }
+.footer-brand { font-size: 12px; line-height: 1.7; }
+.footer-bottom {
+  max-width: 1200px;
+  margin: 32px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  text-align: center;
+  font-size: 12px;
+  color: #666;
+}
+
+/* ====== RESPONSIVO ====== */
+@media (max-width: 768px) {
+  .header { padding: 0 20px; }
+  .header-nav {
+    display: none;
+    position: absolute;
+    top: 70px; left: 0; right: 0;
+    background: var(--escuro);
+    flex-direction: column;
+    padding: 20px;
+    gap: 16px;
+  }
+  .header-nav.open { display: flex; }
+  .menu-toggle { display: block; }
+  .hero { padding: 50px 20px; }
+  .hero h1 { font-size: 26px; }
+  .article-container { padding: 32px 20px 48px; }
+  .article-container h2 { font-size: 24px; margin-top: 36px; }
+  .article-container h3 { font-size: 18px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .cta-section { padding: 48px 20px; }
+  .cta-section h2 { font-size: 22px; }
+}
+
+/* ===== MENU COMPACTO NA FAIXA INTERMEDIARIA =====
+   Com seis itens o cabeçalho precisa de ~969px. O hambúrguer entrava só
+   em 768px, então entre 769 e 968 o menu estourava para fora da tela.
+   Aqui ele usa o mesmo menu compacto do celular até 999px. */
+@media (min-width: 769px) and (max-width: 999px) {
+  .header { padding: 0 24px; }
+  .header-nav {
+    display: none;
+    position: absolute;
+    top: 70px; left: 0; right: 0;
+    background: var(--escuro);
+    flex-direction: column;
+    padding: 20px;
+    gap: 16px;
+  }
+  .header-nav.open { display: flex; }
+  .menu-toggle { display: block; }
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Comprar ou alugar container: qual a melhor opção para o seu caso?",
+  "description": "Comprar ou alugar container? Depende do uso, do prazo e da conta que você faz. Veja o checklist com 5 perguntas que revelam a melhor opção pro seu caso.",
+  "url": "https://www.vendadecontainersusados.com.br/blog/comprar-ou-alugar-container",
+  "datePublished": "2026-04-02",
+  "publisher": {
+    "@type": "Organization",
+    "name": "JCA Empreendimentos",
+    "url": "https://www.vendadecontainersusados.com.br"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.vendadecontainersusados.com.br/blog/comprar-ou-alugar-container"
+  }
+}
+</script>
+</head>
+<body>
+
+<!-- ====== HEADER ====== -->
+<header class="header">
+  <a href="../index.html">
+    <img src="../assets/logo-jca-branca.webp" alt="JCA Empreendimentos" class="header-logo">
+  </a>
+  <button class="menu-toggle" onclick="document.querySelector('.header-nav').classList.toggle('open')" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="header-nav">
+    <a href="../index.html">Início</a>
+    <a href="../produtos.html">Produtos</a>
+    <a href="../casa-container.html">Casa Container</a>
+    <a href="../precos.html">Preços</a>
+    <a href="index.html" class="active">Blog</a>
+    <a href="../empresa.html">Empresa</a>
+    <a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais." class="btn-whatsapp-header" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Fale Conosco
+    </a>
+  </nav>
+</header>
+
+<!-- ====== HERO ====== -->
+<section class="hero">
+  <h1>Comprar ou alugar container: qual a melhor opção para o seu caso?</h1>
+  <p>5 perguntas que revelam o melhor caminho — com comparativo real de custos.</p>
+</section>
+
+<!-- ====== ARTICLE ====== -->
+<article class="article-container">
+
+  <a href="index.html" class="back-link">&larr; Voltar ao blog</a>
+
+  <figure class="blog-img">
+    <img src="../assets/blog/04-patio-containers.webp" alt="Pátio com containers de diversas cores" width="1200" height="800" loading="lazy">
+  </figure>
+
+  <p>Um empreiteiro de Curitiba ligou pra gente pedindo orçamento de compra. Queria 3 containers Dry pra almoxarifado de obra. Prazo da obra: 6 meses.</p>
+
+  <p>Fizemos a conta com ele.</p>
+
+  <p>Comprar 3 Dry HCs de 40 pés: R$ 35.500 (com frete incluso).</p>
+
+  <p>Depois da obra, ele gastaria cerca de R$ 3 mil para tirar os containers e deixá-los parados num pátio, depreciando, ocupando espaço, sem uso definido.</p>
+
+  <p>Alugar os mesmos 3 por 6 meses: R$ 12.600. No último dia, a gente busca. Ele não gasta com armazenamento, não precisa revender, não perde tempo.</p>
+
+  <p>Ele alugou. E no fim da obra, disse que foi a melhor decisão logística do projeto.</p>
+
+  <p>Agora inverte a cena.</p>
+
+  <p>Um empreendedor do litoral queria montar 4 kitnets container pra locação por temporada. Se ele alugasse os containers, estaria pagando aluguel de algo que deveria gerar aluguel. A conta não fecha — nunca fecharia.</p>
+
+  <p>Ele comprou. E o investimento se pagou em 14 meses.</p>
+
+  <p><strong>A resposta pra "comprar ou alugar container" não é uma. São duas — e a certa depende de quem você é e do que você precisa.</strong></p>
+
+  <hr>
+
+  <h2>O erro mais comum: decidir pelo preço do container</h2>
+
+  <p>Quem digita "comprar ou alugar container" no Google geralmente quer uma resposta simples. Comprar é X, alugar é Y, o mais barato vence.</p>
+
+  <p>Mas preço de container é só uma linha do orçamento. O que define se comprar ou alugar é melhor são as outras linhas — as que a maioria das empresas nem menciona.</p>
+
+  <p>Pensa assim:</p>
+
+  <ul>
+    <li>Quem compra pra usar 4 meses e depois não precisa mais, pagou caro por algo que vai virar um problema (de armazenamento, locomoção e conservação).</li>
+    <li>Quem aluga pra um uso permanente, paga todo mês por algo que nunca vai ser dele.</li>
+  </ul>
+
+  <p>A pergunta não é "qual custa menos?". É <strong>"qual custa menos pro meu cenário?"</strong></p>
+
+  <hr>
+
+  <h2>O checklist que resolve: 5 perguntas antes de decidir</h2>
+
+  <p>Responde essas 5 perguntas com honestidade. No final, o caminho vai estar claro.</p>
+
+  <h3>1. Por quanto tempo você precisa do container?</h3>
+
+  <p>Essa é a pergunta que separa 80% dos casos.</p>
+
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>Prazo de uso</th>
+          <th>Recomendação</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Até 12 meses</td>
+          <td>Aluguel quase sempre vence</td>
+        </tr>
+        <tr>
+          <td>12 a 24 meses</td>
+          <td>Zona cinza — depende do uso (veja pergunta 2)</td>
+        </tr>
+        <tr>
+          <td>Acima de 24 meses</td>
+          <td>Compra quase sempre vence</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>A lógica é direta: o aluguel mensal de um Dry de 40 pés gira em torno de R$ 700. Em 15 meses de aluguel, você já pagou o equivalente ao container (a depender da cotação do container). A partir daí, cada mês é dinheiro que não volta.</p>
+
+  <p>Se o uso é temporário — obra, evento, safra, armazenamento sazonal — aluguel. Se é permanente ou de longo prazo — moradia, empreendimento, escritório fixo — compra.</p>
+
+  <h3>2. O container vai gerar receita?</h3>
+
+  <p>Se a resposta é sim, compre.</p>
+
+  <p>Kitnet pra locação, chalé pra Airbnb, vila container, escritório que você alugaria — tudo isso é ativo. Ativo se compra, não se aluga.</p>
+
+  <p>Se o container é custo (almoxarifado de obra, depósito temporário, estande de evento), alugar faz mais sentido. Você paga pelo uso e devolve.</p>
+
+  <p><strong>Regra simples:</strong> se o container vai colocar dinheiro no seu bolso, ele precisa ser seu. Se ele vai tirar dinheiro do seu bolso de qualquer jeito, minimize o quanto ele tira.</p>
+
+  <h3>3. Você tem onde guardar depois?</h3>
+
+  <p>Parece detalhe. Não é.</p>
+
+  <p>Quem compra um container pra uso temporário e não tem pátio, galpão ou terreno, precisa pagar armazenamento depois. Ou tenta revender — e descobre que container usado sem uso definido não tem fila de compradores.</p>
+
+  <p>Se você não tem destino pro container depois do uso, o aluguel elimina esse problema. Acabou o prazo, a gente retira. Simples.</p>
+
+  <h3>4. Você precisa de adaptação (habitável, escritório, loja)?</h3>
+
+  <p>Container adaptado — com elétrica, hidráulica, acabamento, isolamento — é um investimento. E investimento não se aluga.</p>
+
+  <p>Ninguém vai investir R$ 30 mil em acabamento de um container que não é dele. E ninguém deveria.</p>
+
+  <p>Se o projeto envolve transformação (habitação, comércio, escritório permanente), a compra é o único caminho que faz sentido.</p>
+
+  <p>Agora, se o uso é bruto — armazenamento, canteiro de obras, depósito de materiais — o container sai do caminhão e começa a trabalhar. Sem reforma. Aluguel resolve.</p>
+
+  <h3>5. Qual o custo de ficar sem?</h3>
+
+  <p>Essa é a pergunta que ninguém faz.</p>
+
+  <p>O empreendedor com terreno parado não está "economizando" enquanto decide entre comprar ou alugar. Ele está pagando IPTU, perdendo receita de locação e deixando o terreno depreciar o entorno.</p>
+
+  <p>Se a resposta pra "quanto estou perdendo por mês sem o container?" é maior que o aluguel mensal, você já deveria ter resolvido isso. E se o plano é de longo prazo, a compra se justifica ainda mais.</p>
+
+  <hr>
+
+  <h2>Na prática: 4 perfis e a decisão certa pra cada um</h2>
+
+  <h3>Perfil 1 — Empreiteiro / construtora</h3>
+
+  <p><strong>Uso:</strong> Almoxarifado, escritório de obra, vestiário, depósito.</p>
+  <p><strong>Prazo:</strong> Duração da obra (3 a 18 meses).</p>
+  <p><strong>Decisão: Alugar.</strong> O container é ferramenta de trabalho temporária. Acabou a obra, devolveu. Sem estoque, sem pátio lotado.</p>
+
+  <h3>Perfil 2 — Empreendedor imobiliário</h3>
+
+  <p><strong>Uso:</strong> Kitnets, chalés, vila container, Airbnb.</p>
+  <p><strong>Prazo:</strong> Permanente — o container é o produto.</p>
+  <p><strong>Decisão: Comprar (reefer).</strong> Vai transformar, vai alugar, vai gerar receita. O container reefer já vem com isolamento de fábrica — menos obra, menos custo, mais rápido gerando retorno.</p>
+
+  <h3>Perfil 3 — Empresa que precisa de espaço extra</h3>
+
+  <p><strong>Uso:</strong> Estoque, arquivo, depósito de materiais.</p>
+  <p><strong>Prazo:</strong> Depende. Se a demanda é sazonal (Black Friday, safra, pico de produção), aluguel. Se é permanente, compra.</p>
+  <p><strong>Decisão: Depende do prazo.</strong> Mesma regra: até 12 meses, aluga. Acima de 24, compra. No meio, faça a conta.</p>
+
+  <h3>Perfil 4 — Produtor de eventos</h3>
+
+  <p><strong>Uso:</strong> Bilheteria, bar, loja, estande, camarim.</p>
+  <p><strong>Prazo:</strong> Dias ou semanas.</p>
+  <p><strong>Decisão: Alugar.</strong> Sem discussão. Comprar container pra usar 3 dias é queimar dinheiro.</p>
+
+  <hr>
+
+  <h2>Comparativo direto: compra vs aluguel num cenário real</h2>
+
+  <p>Vamos pegar um container Dry HC de 40 pés pra uso como depósito.</p>
+
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th></th>
+          <th>Compra</th>
+          <th>Aluguel (12 meses)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Custo do container</td>
+          <td>R$ 11.000</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>Aluguel mensal</td>
+          <td>—</td>
+          <td>R$ 700/mês</td>
+        </tr>
+        <tr>
+          <td>Transporte (ida)</td>
+          <td>~R$ 1.500</td>
+          <td>Incluso</td>
+        </tr>
+        <tr>
+          <td>Transporte (volta)</td>
+          <td>—</td>
+          <td>Incluso</td>
+        </tr>
+        <tr>
+          <td>Total em 12 meses</td>
+          <td>R$ 15.500</td>
+          <td>R$ 8.400</td>
+        </tr>
+        <tr>
+          <td>Total em 24 meses</td>
+          <td>R$ 15.500</td>
+          <td>R$ 16.800</td>
+        </tr>
+        <tr>
+          <td>Total em 36 meses</td>
+          <td>R$ 15.500</td>
+          <td>R$ 25.200</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>Em 12 meses, o aluguel custa quase metade. Em 24, empata. A partir daí, cada mês de aluguel é prejuízo.</p>
+
+  <p>E se o uso for habitável? A conta nem precisa existir. Compra. Sempre. Porque você vai investir em transformação — e transformação só faz sentido em algo que é seu. Pra entender os custos reais dessa transformação, veja <a href="container-habitavel-quanto-custa-2026.html" class="internal-link">Container habitável: quanto custa em 2026</a>.</p>
+
+  <hr>
+
+  <h2>O que a JCA oferece nos dois cenários</h2>
+
+  <figure class="blog-img">
+    <img src="../assets/Foto empresa/patio-jca.webp" alt="Vista aérea do pátio da JCA Empreendimentos em Paranaguá" width="1200" height="800" loading="lazy">
+    <figcaption>Pátio da JCA em Paranaguá — estoque próprio de containers Dry e Reefer</figcaption>
+  </figure>
+
+  <p><strong>Se você vai comprar:</strong></p>
+
+  <ul>
+    <li>Container Dry (DC ou HC) ou reefer, com nota fiscal e inspeção.</li>
+    <li>Orientação sobre qual tipo faz sentido pro seu projeto.</li>
+    <li>Transporte com munck até o seu terreno.</li>
+    <li>Se for habitável: projeto completo — da base ao acabamento.</li>
+  </ul>
+
+  <p><strong>Se você vai alugar:</strong></p>
+
+  <ul>
+    <li>Contratos flexíveis (mínimo de 1 mês).</li>
+    <li>Container inspecionado, vedado e pronto pra uso.</li>
+    <li>Renovação simples se o prazo mudar.</li>
+  </ul>
+
+  <p>Nos dois casos, você fala com gente — não com robôs de WhatsApp.</p>
+
+  <hr>
+
+  <h2>A decisão é sua. A conta, a gente ajuda a fazer.</h2>
+
+  <p>Se depois dessas 5 perguntas você já sabe o caminho, ótimo.</p>
+
+  <p>Se ainda está na dúvida — ou se quer validar os números pro seu caso específico — manda uma mensagem.</p>
+
+  <p>A gente senta, faz a conta junto e te mostra o que faz sentido. Sem empurrar venda, sem pressa.</p>
+
+  <p><strong>Porque a pior decisão não é comprar nem alugar. É ficar parado enquanto o terreno, o projeto ou a oportunidade esperam.</strong></p>
+
+  <p>Se o plano é montar kitnets pra locação, leia também: <a href="kitnet-container-investimento.html" class="internal-link">Kitnet container: investimento, retorno e por que empreendedores estão apostando nisso</a>. E se a dúvida é entre container e alvenaria, veja <a href="casa-container-vs-alvenaria.html" class="internal-link">Casa container vs alvenaria: qual compensa financeiramente?</a></p>
+
+</article>
+
+<!-- ====== CTA FINAL ====== -->
+<section class="cta-section">
+  <h2>Não sabe se compra ou aluga? A gente faz a conta com você.</h2>
+  <p>Fale com a nossa equipe. Sem robôs, sem espera — você fala direto com quem trabalha com container todo dia.</p>
+  <a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20vim%20pelo%20artigo%20sobre%20comprar%20ou%20alugar%20container%20e%20gostaria%20de%20um%20or%C3%A7amento." class="btn-whatsapp-cta" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    Solicitar orçamento personalizado
+  </a>
+</section>
+
+<!-- ====== VOLTAR AO BLOG ====== -->
+<a href="index.html" class="back-link-bottom">&larr; Voltar ao blog</a>
+
+<!-- ====== FOOTER ====== -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <img src="../assets/logo-jca-branca.webp" alt="JCA Empreendimentos" style="height: 36px; margin-bottom: 14px;">
+      <p class="footer-brand">JCA Empreendimentos — Venda, locação e transformação de containers usados direto do Porto de Paranaguá. Atendemos todo o Brasil com procedência garantida e nota fiscal.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Páginas</h4>
+      <a href="../index.html">Início</a>
+      <a href="../produtos.html">Produtos</a>
+      <a href="../casa-container.html">Casa Container</a>
+      <a href="../precos.html">Preços</a>
+      <a href="../empresa.html">Empresa</a>
+    </div>
+    <div class="footer-col">
+      <h4>Blog</h4>
+      <a href="index.html">Artigos</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <a href="https://wa.me/5541999388789" target="_blank" rel="noopener">WhatsApp: (41) 99938-8789</a>
+      <a href="tel:+5541999388789">Telefone: (41) 99938-8789</a>
+      <p>Paranaguá — PR</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2026 JCA Empreendimentos. Todos os direitos reservados.
+  </div>
+</footer>
+
+<!-- ====== WHATSAPP FLUTUANTE ====== -->
+<a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20vim%20pelo%20artigo%20sobre%20comprar%20ou%20alugar%20container%20e%20gostaria%20de%20um%20or%C3%A7amento." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp">
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<style>
+.whatsapp-float{position:fixed;bottom:24px;right:24px;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,0.25);z-index:9999;transition:transform .2s,box-shadow .2s}
+.whatsapp-float:hover{transform:scale(1.1);box-shadow:0 6px 20px rgba(0,0,0,0.3)}
+</style>
+
+<!-- ====== MODAL FORMULÁRIO BREVO ====== -->
+<div id="jca-modal-overlay" style="display:none;">
+  <div id="jca-modal">
+    <button id="jca-modal-close" aria-label="Fechar">&times;</button>
+    <div id="jca-modal-header">
+      <h3>Fale com a JCA</h3>
+      <p>Preencha para ser atendido no WhatsApp</p>
+    </div>
+    <form id="jca-lead-form">
+      <input type="text" name="nome" placeholder="Seu nome *" required>
+      <input type="email" name="email" placeholder="Seu melhor e-mail *" required>
+      <input type="tel" name="telefone" placeholder="Telefone com DDD *" required>
+      <input type="text" name="empresa" placeholder="Nome da empresa (opcional)">
+      <label class="jca-field-label">Você quer:</label>
+      <div class="jca-radio-group">
+        <label><input type="radio" name="tipo" value="Compra" required> Comprar</label>
+        <label><input type="radio" name="tipo" value="Locação"> Alugar</label>
+        <label><input type="radio" name="tipo" value="Ainda não sei"> Ainda não sei</label>
+      </div>
+      <select name="objetivo" required>
+        <option value="" disabled selected>O que pretende fazer com o container? *</option>
+        <option value="Armazenamento (obra/estoque)">Guardar materiais ou equipamentos</option>
+        <option value="Moradia (kitnet/chalé/casa)">Montar kitnet, chalé ou moradia</option>
+        <option value="Escritório/espaço comercial">Montar escritório ou espaço comercial</option>
+        <option value="Loja/quiosque/food truck">Montar loja, quiosque ou food truck</option>
+        <option value="Banheiro/vestiário">Banheiro ou vestiário</option>
+        <option value="Outro">Outro</option>
+      </select>
+      <button type="submit" id="jca-form-btn">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Enviar e falar no WhatsApp
+      </button>
+      <p class="jca-form-nota">Seus dados estão seguros. Não enviamos spam.</p>
+    </form>
+  </div>
+</div>
+<style>
+#jca-modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:10000;display:flex;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(3px)}
+#jca-modal{background:#fff;border-radius:12px;width:100%;max-width:440px;max-height:90vh;overflow-y:auto;position:relative;box-shadow:0 20px 60px rgba(0,0,0,0.3);animation:jcaSlideUp .3s ease}
+@keyframes jcaSlideUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+#jca-modal-close{position:absolute;top:12px;right:16px;background:none;border:none;font-size:28px;color:#fff;cursor:pointer;z-index:2;line-height:1;opacity:.8;transition:opacity .2s}
+#jca-modal-close:hover{opacity:1}
+#jca-modal-header{background:linear-gradient(135deg,var(--bordo) 0%,var(--bordo-escuro) 100%);padding:24px 28px 20px;border-radius:12px 12px 0 0}
+#jca-modal-header h3{color:#fff;font-size:20px;font-weight:700;margin-bottom:4px}
+#jca-modal-header p{color:rgba(255,255,255,0.8);font-size:13px;font-weight:400}
+#jca-lead-form{padding:24px 28px 20px;display:flex;flex-direction:column;gap:14px}
+#jca-lead-form input[type="text"],#jca-lead-form input[type="email"],#jca-lead-form input[type="tel"],#jca-lead-form select{width:100%;padding:12px 14px;border:1.5px solid #ddd;border-radius:8px;font-family:'Inter',sans-serif;font-size:14px;color:#333;transition:border-color .2s;background:#fff;outline:none}
+#jca-lead-form input:focus,#jca-lead-form select:focus{border-color:var(--bordo)}
+#jca-lead-form select{color:#777;cursor:pointer}
+#jca-lead-form select:valid{color:#333}
+.jca-field-label{font-size:13px;font-weight:600;color:#555;margin-bottom:-6px}
+.jca-radio-group{display:flex;gap:16px;flex-wrap:wrap}
+.jca-radio-group label{display:flex;align-items:center;gap:6px;font-size:14px;color:#444;cursor:pointer;font-weight:500}
+.jca-radio-group input[type="radio"]{accent-color:var(--bordo);width:16px;height:16px;cursor:pointer}
+#jca-form-btn{width:100%;padding:14px;background:var(--whatsapp);color:#fff;border:none;border-radius:8px;font-family:'Inter',sans-serif;font-size:15px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;transition:background .2s,transform .1s;margin-top:4px}
+#jca-form-btn:hover{background:var(--whatsapp-hover);transform:scale(1.02)}
+#jca-form-btn:active{transform:scale(.98)}
+#jca-form-btn:disabled{opacity:.6;cursor:wait}
+.jca-form-nota{text-align:center;font-size:11px;color:#999;margin-top:-4px}
+@media(max-width:480px){#jca-modal{max-width:100%;border-radius:10px}#jca-lead-form{padding:20px 20px 16px;gap:12px}#jca-modal-header{padding:20px 20px 16px}.jca-radio-group{gap:12px}}
+</style>
+<script>
+(function(){
+  var FETCH_PATH='../brevo-submit.php';
+  var overlay=document.getElementById('jca-modal-overlay'),form=document.getElementById('jca-lead-form'),btn=document.getElementById('jca-form-btn'),closeBtn=document.getElementById('jca-modal-close'),pendingUrl='';
+  var wppSvg='<svg viewBox="0 0 24 24" width="20" height="20" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>';
+  function salvarLocal(d){try{var p=JSON.parse(localStorage.getItem('jca_leads')||'[]');d._ts=Date.now();p.push(d);localStorage.setItem('jca_leads',JSON.stringify(p))}catch(e){}}
+  function removerLocal(email){try{var p=JSON.parse(localStorage.getItem('jca_leads')||'[]');p=p.filter(function(l){return l.email!==email});if(p.length)localStorage.setItem('jca_leads',JSON.stringify(p));else localStorage.removeItem('jca_leads')}catch(e){}}
+  (function(){try{var p=JSON.parse(localStorage.getItem('jca_leads')||'[]');if(!p.length)return;var now=Date.now();p.forEach(function(l){if(now-l._ts>604800000){removerLocal(l.email);return}var d={nome:l.nome,email:l.email,telefone:l.telefone,empresa:l.empresa,tipo:l.tipo,objetivo:l.objetivo,pagina:l.pagina||''};fetch(FETCH_PATH,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d),keepalive:true}).then(function(r){if(r.ok)removerLocal(l.email)}).catch(function(){})})}catch(e){}})();
+  document.addEventListener('click',function(e){var link=e.target.closest('a[href*="wa.me"]');if(!link)return;e.preventDefault();pendingUrl=link.href;overlay.style.display='flex';form.reset();setTimeout(function(){form.querySelector('input[name="nome"]').focus()},100)});
+  closeBtn.addEventListener('click',function(){overlay.style.display='none'});
+  overlay.addEventListener('click',function(e){if(e.target===overlay)overlay.style.display='none'});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')overlay.style.display='none'});
+  form.addEventListener('submit',function(e){
+    e.preventDefault();btn.disabled=true;btn.textContent='Enviando...';
+    var data={nome:form.nome.value.trim(),email:form.email.value.trim(),telefone:form.telefone.value.trim(),empresa:form.empresa.value.trim(),tipo:form.tipo?form.tipo.value:'',objetivo:form.objetivo.value,pagina:'blog-comprar-ou-alugar'};
+    function resetBtn(){btn.disabled=false;btn.innerHTML=wppSvg+' Enviar e falar no WhatsApp'}
+    function irParaWhatsApp(){overlay.style.display='none';resetBtn();window.location.href=pendingUrl}
+    salvarLocal(data);
+    var timeout=setTimeout(function(){console.warn('[JCA] Timeout 5s');irParaWhatsApp()},5000);
+    fetch(FETCH_PATH,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data),keepalive:true})
+    .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
+    .then(function(result){clearTimeout(timeout);removerLocal(data.email);console.log('[JCA] Lead salvo na Brevo:',result);irParaWhatsApp()})
+    .catch(function(err){clearTimeout(timeout);console.error('[JCA] Erro ao salvar lead:',err);irParaWhatsApp()});
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — Containers Usados, Habitação e Projetos | JCA</title>
+<meta name="description" content="Como comprar containers usados e lucrar com eles. Preços reais, comparativos honestos e projetos de quem transforma containers em renda todo dia.">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="canonical" href="https://vendadecontainersusados.com.br/blog/">
+<meta property="og:title" content="Blog — JCA Empreendimentos">
+<meta property="og:description" content="Artigos sobre containers habitáveis, preços, comparativos e dicas para empreendedores.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vendadecontainersusados.com.br/blog/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; color: #333; background: #fff; line-height: 1.6; }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+
+:root {
+  --laranja: #FF6600;
+  --bordo: #8C1414;
+  --bordo-escuro: #6B0F0F;
+  --branco: #FFFFFF;
+  --cinza-claro: #F5F5F5;
+  --cinza-texto: #555;
+  --escuro: #1a1a1a;
+  --whatsapp: #25D366;
+  --whatsapp-hover: #1EBE57;
+}
+
+/* ====== HEADER ====== */
+.header {
+  background: var(--escuro);
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.header-logo { height: 44px; }
+.header-nav { display: flex; align-items: center; gap: 32px; }
+.header-nav a {
+  color: var(--branco);
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s;
+  letter-spacing: 0.3px;
+}
+.header-nav a:hover { color: var(--laranja); }
+.header-nav a.active { color: var(--laranja); }
+.btn-whatsapp-header {
+  background: var(--whatsapp);
+  color: var(--branco) !important;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.2s;
+}
+.btn-whatsapp-header:hover { background: var(--whatsapp-hover); }
+.btn-whatsapp-header svg { width: 18px; height: 18px; fill: #fff; }
+.menu-toggle { display: none; background: none; border: none; cursor: pointer; }
+.menu-toggle span { display: block; width: 24px; height: 2px; background: #fff; margin: 5px 0; transition: 0.3s; }
+
+/* ====== HERO ====== */
+.hero {
+  background: linear-gradient(135deg, var(--bordo) 0%, var(--bordo-escuro) 100%);
+  padding: 64px 40px;
+  text-align: center;
+  color: var(--branco);
+}
+.hero h1 { font-size: 38px; font-weight: 800; margin-bottom: 12px; }
+.hero p { font-size: 17px; max-width: 650px; margin: 0 auto; opacity: 0.9; }
+
+/* ====== ARTIGOS ====== */
+.section { padding: 64px 40px; max-width: 1100px; margin: 0 auto; }
+.artigos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+.artigo-card {
+  background: var(--branco);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+.artigo-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.1); }
+.artigo-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--laranja);
+  background: rgba(255,102,0,0.08);
+  padding: 4px 12px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+  width: fit-content;
+}
+.artigo-card-body { padding: 32px; display: flex; flex-direction: column; flex-grow: 1; }
+.artigo-card h2 { font-size: 20px; font-weight: 700; color: var(--bordo); margin-bottom: 12px; line-height: 1.4; }
+.artigo-card p { font-size: 14px; color: var(--cinza-texto); line-height: 1.7; flex-grow: 1; margin-bottom: 20px; }
+.artigo-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--laranja);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: gap 0.2s;
+}
+.artigo-link:hover { gap: 10px; }
+.artigo-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: var(--bordo);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 5px 14px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.artigo-card { position: relative; }
+.artigo-card-img { width: 100%; height: 200px; object-fit: cover; display: block; }
+.artigo-date { font-size: 12px; color: #999; margin-bottom: 8px; }
+
+/* ====== CARROSSEL ====== */
+.carousel-section { padding: 48px 40px 0; max-width: 1100px; margin: 0 auto; }
+.carousel-section h2 { font-size: 24px; font-weight: 800; color: var(--bordo); margin-bottom: 24px; }
+.carousel-wrapper { position: relative; overflow: hidden; border-radius: 12px; }
+.carousel-track { display: flex; transition: transform 0.5s ease; }
+.carousel-slide { min-width: 100%; position: relative; }
+.carousel-slide img { width: 100%; height: 400px; object-fit: cover; display: block; }
+.carousel-slide-overlay { position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(0,0,0,0.8)); padding: 40px 32px 28px; }
+.carousel-slide-overlay h3 { color: #fff; font-size: 24px; font-weight: 800; margin-bottom: 6px; line-height: 1.3; }
+.carousel-slide-overlay span { color: rgba(255,255,255,0.7); font-size: 13px; }
+.carousel-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.5); color: #fff; border: none; width: 44px; height: 44px; border-radius: 50%; font-size: 20px; cursor: pointer; transition: background 0.2s; z-index: 2; display: flex; align-items: center; justify-content: center; }
+.carousel-btn:hover { background: rgba(0,0,0,0.8); }
+.carousel-btn.prev { left: 12px; }
+.carousel-btn.next { right: 12px; }
+.carousel-dots { display: flex; justify-content: center; gap: 8px; margin-top: 16px; }
+.carousel-dot { width: 10px; height: 10px; border-radius: 50%; background: #ddd; border: none; cursor: pointer; transition: background 0.2s; }
+.carousel-dot.active { background: var(--bordo); }
+
+@media (max-width: 768px) {
+  .carousel-section { padding: 32px 20px 0; }
+  .carousel-slide img { height: 260px; }
+  .carousel-slide-overlay h3 { font-size: 18px; }
+  .carousel-slide-overlay { padding: 30px 20px 20px; }
+  .carousel-btn { width: 36px; height: 36px; font-size: 16px; }
+  .artigo-card-img { height: 160px; }
+}
+
+/* ====== CTA ====== */
+.cta-section {
+  background: linear-gradient(135deg, var(--laranja) 0%, #e85500 100%);
+  padding: 64px 40px;
+  text-align: center;
+  color: var(--branco);
+}
+.cta-section h2 { font-size: 30px; font-weight: 800; margin-bottom: 14px; }
+.cta-section p { font-size: 16px; margin-bottom: 28px; opacity: 0.95; }
+.btn-whatsapp-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--whatsapp);
+  color: #fff;
+  padding: 16px 36px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  transition: background 0.2s, transform 0.2s;
+}
+.btn-whatsapp-cta:hover { background: var(--whatsapp-hover); transform: scale(1.03); }
+.btn-whatsapp-cta svg { width: 22px; height: 22px; fill: #fff; }
+
+/* ====== FOOTER ====== */
+.footer {
+  background: var(--escuro);
+  color: #aaa;
+  padding: 48px 40px 24px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.footer-col h4 {
+  color: var(--branco);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.footer-col p, .footer-col a {
+  font-size: 13px;
+  color: #999;
+  line-height: 2;
+  display: block;
+}
+.footer-col a:hover { color: var(--laranja); }
+.footer-brand { font-size: 12px; line-height: 1.7; }
+.footer-bottom {
+  max-width: 1200px;
+  margin: 32px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  text-align: center;
+  font-size: 12px;
+  color: #666;
+}
+
+/* ====== RESPONSIVO ====== */
+@media (max-width: 768px) {
+  .header { padding: 0 20px; }
+  .header-nav {
+    display: none;
+    position: absolute;
+    top: 70px; left: 0; right: 0;
+    background: var(--escuro);
+    flex-direction: column;
+    padding: 20px;
+    gap: 16px;
+  }
+  .header-nav.open { display: flex; }
+  .menu-toggle { display: block; }
+  .hero { padding: 50px 20px; }
+  .hero h1 { font-size: 26px; }
+  .section { padding: 40px 20px; }
+  .artigos-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .cta-section { padding: 48px 20px; }
+  .cta-section h2 { font-size: 22px; }
+}
+
+/* ===== MENU COMPACTO NA FAIXA INTERMEDIARIA =====
+   Com seis itens o cabeçalho precisa de ~969px. O hambúrguer entrava só
+   em 768px, então entre 769 e 968 o menu estourava para fora da tela.
+   Aqui ele usa o mesmo menu compacto do celular até 999px. */
+@media (min-width: 769px) and (max-width: 999px) {
+  .header { padding: 0 24px; }
+  .header-nav {
+    display: none;
+    position: absolute;
+    top: 70px; left: 0; right: 0;
+    background: var(--escuro);
+    flex-direction: column;
+    padding: 20px;
+    gap: 16px;
+  }
+  .header-nav.open { display: flex; }
+  .menu-toggle { display: block; }
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "Blog — JCA Empreendimentos",
+  "description": "Artigos sobre containers habitáveis, preços, comparativos e dicas para empreendedores.",
+  "url": "https://www.vendadecontainersusados.com.br/blog/",
+  "publisher": {
+    "@type": "LocalBusiness",
+    "name": "JCA Empreendimentos",
+    "telephone": "+5541999388789"
+  }
+}
+</script>
+</head>
+<body>
+
+<!-- ====== HEADER ====== -->
+<header class="header">
+  <a href="../index.html">
+    <img src="../assets/logo-jca-branca.webp" alt="JCA Empreendimentos" class="header-logo">
+  </a>
+  <button class="menu-toggle" onclick="document.querySelector('.header-nav').classList.toggle('open')" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="header-nav">
+    <a href="../index.html">Início</a>
+    <a href="../produtos.html">Produtos</a>
+    <a href="../casa-container.html">Casa Container</a>
+    <a href="../precos.html">Preços</a>
+    <a href="index.html" class="active">Blog</a>
+    <a href="../empresa.html">Empresa</a>
+    <a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais." class="btn-whatsapp-header" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Fale Conosco
+    </a>
+  </nav>
+</header>
+
+<!-- ====== HERO ====== -->
+<section class="hero">
+  <h1>Container usado: guias, preços e projetos reais</h1>
+  <p>Preços reais, comparativos honestos e projetos de quem transforma containers em renda todo dia.</p>
+</section>
+
+<!-- ====== INTRO ====== -->
+<section class="section" style="max-width:800px;margin:0 auto;padding:32px 40px 0;text-align:center;">
+  <p style="font-size:15px;color:#555;line-height:1.8;">A JCA trabalha com containers usados desde o Porto de Paranaguá. Aqui no blog, você encontra o que não vai achar em classificado: tabelas de preço atualizadas, comparativos entre tipos de container, guias de investimento com números reais e projetos que transformam um container usado em fonte de renda. Todos os artigos são escritos com base na operação real da JCA e atualizados conforme o mercado muda.</p>
+</section>
+
+<!-- ====== CARROSSEL DESTAQUE ====== -->
+<section class="carousel-section">
+  <h2>Destaques</h2>
+  <div class="carousel-wrapper">
+    <div class="carousel-track" id="carouselTrack">
+      <a href="container-usado.html" class="carousel-slide">
+        <img src="../assets/blog/capa-artigo-10.webp" alt="Containers usados no pátio da JCA" loading="lazy">
+        <div class="carousel-slide-overlay">
+          <span>Novo</span>
+          <h3>Container usado: preços reais, tipos e onde comprar em 2026</h3>
+        </div>
+      </a>
+      <a href="container-para-mercadinho.html" class="carousel-slide">
+        <img src="../assets/blog/capa-artigo-9.webp" alt="Container para mercadinho" loading="lazy">
+        <div class="carousel-slide-overlay">
+          <span>Novo</span>
+          <h3>Container para mercadinho: quanto custa e como montar o seu em 2026</h3>
+        </div>
+      </a>
+      <a href="kitnet-container-investimento.html" class="carousel-slide">
+        <img src="../assets/blog/capa-artigo-4.webp" alt="Kitnet container em Curitiba" loading="lazy">
+        <div class="carousel-slide-overlay">
+          <span>Mais lido</span>
+          <h3>Kitnet container: investimento, retorno e por que empreendedores estão apostando nisso</h3>
+        </div>
+      </a>
+      <a href="vila-container-empreendimento.html" class="carousel-slide">
+        <img src="../assets/blog/capa-artigo-8.webp" alt="Vila container com kitnets para locação" loading="lazy">
+        <div class="carousel-slide-overlay">
+          <span>Novo</span>
+          <h3>Vila container: como montar um empreendimento lucrativo do zero</h3>
+        </div>
+      </a>
+      <a href="aluguel-container-preco-2026.html" class="carousel-slide">
+        <img src="../assets/blog/Capa artigo 7.webp" alt="Container para locação" loading="lazy">
+        <div class="carousel-slide-overlay">
+          <span>Locação</span>
+          <h3>Quanto custa o aluguel de container em 2026?</h3>
+        </div>
+      </a>
+      <a href="container-20-pes-vs-40-pes.html" class="carousel-slide">
+        <img src="../assets/blog/capa-artigo-6.webp" alt="Container 20 pés vs 40 pés" loading="lazy">
+        <div class="carousel-slide-overlay">
+          <span>Guia Prático</span>
+          <h3>Container 20 pés vs 40 pés: qual escolher?</h3>
+        </div>
+      </a>
+      <a href="container-airbnb-investimento.html" class="carousel-slide">
+        <img src="../assets/blog/capa-artigo-5.webp" alt="Chalé container para Airbnb" loading="lazy">
+        <div class="carousel-slide-overlay">
+          <span>Airbnb</span>
+          <h3>Container para Airbnb: vale a pena o investimento em 2026?</h3>
+        </div>
+      </a>
+      <a href="casa-container-vs-alvenaria.html" class="carousel-slide">
+        <img src="../assets/blog/03-alvenaria-obra.webp" alt="Casa container vs alvenaria" loading="lazy">
+        <div class="carousel-slide-overlay">
+          <span>Comparativo</span>
+          <h3>Casa container vs alvenaria: qual compensa financeiramente?</h3>
+        </div>
+      </a>
+      <a href="container-habitavel-quanto-custa-2026.html" class="carousel-slide">
+        <img src="../assets/blog/01-containers-porto.webp" alt="Containers no porto" loading="lazy">
+        <div class="carousel-slide-overlay">
+          <span>Preços</span>
+          <h3>Container habitável: quanto custa em 2026 (com tabela real de preços)</h3>
+        </div>
+      </a>
+    </div>
+    <button class="carousel-btn prev" onclick="moveCarousel(-1)" aria-label="Anterior">&#10094;</button>
+    <button class="carousel-btn next" onclick="moveCarousel(1)" aria-label="Próximo">&#10095;</button>
+  </div>
+  <div class="carousel-dots" id="carouselDots"></div>
+</section>
+
+<!-- ====== ARTIGOS ====== -->
+<section class="section">
+  <div class="artigos-grid">
+
+    <a href="casa-container-pronta.html" class="artigo-card">
+      <span class="artigo-badge">Novo</span>
+      <img src="../assets/casa-container/projeto-interior-1.webp" alt="Interior de casa container entregue pela JCA" class="artigo-card-img" loading="lazy">
+      <div class="artigo-card-body">
+        <span class="artigo-date">20 jul 2026</span>
+        <span class="artigo-tag">Casa Container</span>
+        <h2>Casa container pronta: o que vem incluído e quanto custa</h2>
+        <p>A palavra "pronta" esconde três significados diferentes. Veja o que vem incluído, o que ainda vai te custar e o preço real por tamanho em 2026.</p>
+        <span class="artigo-link">Ler artigo &rarr;</span>
+      </div>
+    </a>
+
+    <a href="container-usado.html" class="artigo-card">
+      <img src="../assets/blog/capa-artigo-10.webp" alt="Containers usados no pátio da JCA" class="artigo-card-img" loading="lazy">
+      <div class="artigo-card-body">
+        <span class="artigo-date">24 abr 2026</span>
+        <span class="artigo-tag">Guia de Compra</span>
+        <h2>Container usado: preços reais, tipos e onde comprar em 2026</h2>
+        <p>Container usado a partir de R$ 8.500 (20 pés) e R$ 10.500 (40 pés). Preços reais por tipo, o que verificar antes de comprar e como não cair em armadilha.</p>
+        <span class="artigo-link">Ler artigo &rarr;</span>
+      </div>
+    </a>
+
+    <a href="container-para-mercadinho.html" class="artigo-card">
+      <img src="../assets/blog/capa-artigo-9.webp" alt="Container para mercadinho" class="artigo-card-img" loading="lazy">
+      <div class="artigo-card-body">
+        <span class="artigo-date">24 abr 2026</span>
+        <span class="artigo-tag">Mercadinho</span>
+        <h2>Container para mercadinho: quanto custa e como montar o seu em 2026</h2>
+        <p>Container para mercadinho custa a partir de R$ 38 mil. Veja como funciona, o que vem incluso e por que franquias como Easy Market e Market 4U operam em containers.</p>
+        <span class="artigo-link">Ler artigo &rarr;</span>
+      </div>
+    </a>
+
+    <a href="vila-container-empreendimento.html" class="artigo-card">
+      <img src="../assets/blog/capa-artigo-8.webp" alt="Vila container com kitnets para locação" class="artigo-card-img" loading="lazy">
+      <div class="artigo-card-body">
+        <span class="artigo-date">14 abr 2026</span>
+        <span class="artigo-tag">Empreendimento</span>
+        <h2>Vila container: como montar um empreendimento lucrativo do zero</h2>
+        <p>16 kitnets, 8 containers reefer, retorno em 19 meses. Do planejamento à locação com números reais de um projeto na Grande Curitiba.</p>
+        <span class="artigo-link">Ler artigo &rarr;</span>
+      </div>
+    </a>
+
+    <a href="aluguel-container-preco-2026.html" class="artigo-card">
+      <img src="../assets/blog/Capa artigo 7.webp" alt="Container para locação" class="artigo-card-img" loading="lazy">
+      <div class="artigo-card-body">
+        <span class="artigo-date">09 abr 2026</span>
+        <span class="artigo-tag">Locação</span>
+        <h2>Quanto custa o aluguel de container em 2026? (escritório, obra, almoxarifado)</h2>
+        <p>Aluguel de container custa entre R$ 500 e R$ 800 por mês. Veja preços reais, o que está incluso, e por que empresas estão trocando galpão por container.</p>
+        <span class="artigo-link">Ler artigo &rarr;</span>
+      </div>
+    </a>
+
+    <a href="kitnet-container-investimento.html" class="artigo-card">
+      <span class="artigo-badge">Mais lido</span>
+      <img src="../assets/blog/thumb-artigo-4.webp" alt="Kitnet container em Curitiba" class="artigo-card-img" loading="lazy">
+      <div class="artigo-card-body">
+        <span class="artigo-date">26 mar 2026</span>
+        <span class="artigo-tag">Investimento</span>
+        <h2>Kitnet container: investimento, retorno e por que empreendedores estão apostando nisso</h2>
+        <p>20 kitnets em 10 containers reefer. 100% locadas há 3 anos. Veja os números reais de um projeto em Curitiba.</p>
+        <span class="artigo-link">Ler artigo &rarr;</span>
+      </div>
+    </a>
+
+    <a href="container-20-pes-vs-40-pes.html" class="artigo-card">
+      <img src="../assets/blog/thumb-artigo-6.webp" alt="Container 20 pés vs 40 pés" class="artigo-card-img" loading="lazy">
+      <div class="artigo-card-body">
+        <span class="artigo-date">07 abr 2026</span>
+        <span class="artigo-tag">Guia Prático</span>
+        <h2>Container 20 pés vs 40 pés: qual escolher?</h2>
+        <p>O tamanho certo depende do uso, não do orçamento. Veja as medidas reais, os melhores usos de cada um e como escolher sem errar.</p>
+        <span class="artigo-link">Ler artigo &rarr;</span>
+      </div>
+    </a>
+
+    <a href="container-airbnb-investimento.html" class="artigo-card">
+      <img src="../assets/blog/thumb-artigo-5.webp" alt="Chalé container para Airbnb" class="artigo-card-img" loading="lazy">
+      <div class="artigo-card-body">
+        <span class="artigo-date">06 abr 2026</span>
+        <span class="artigo-tag">Airbnb</span>
+        <h2>Container para Airbnb: vale a pena o investimento em 2026?</h2>
+        <p>Container para Airbnb custa a partir de R$ 50 mil e se paga em 10-14 meses. Veja os números reais e descubra onde investir no Paraná.</p>
+        <span class="artigo-link">Ler artigo &rarr;</span>
+      </div>
+    </a>
+
+    <a href="casa-container-vs-alvenaria.html" class="artigo-card">
+      <img src="../assets/blog/thumb-artigo-3.webp" alt="Casa container vs alvenaria" class="artigo-card-img" loading="lazy">
+      <div class="artigo-card-body">
+        <span class="artigo-date">26 mar 2026</span>
+        <span class="artigo-tag">Comparativo</span>
+        <h2>Casa container vs alvenaria: qual compensa financeiramente?</h2>
+        <p>Casa container ou alvenaria? Comparamos custo por m², prazo, risco financeiro e retorno real. Veja os números antes de decidir.</p>
+        <span class="artigo-link">Ler artigo &rarr;</span>
+      </div>
+    </a>
+
+    <a href="comprar-ou-alugar-container.html" class="artigo-card">
+      <img src="../assets/blog/thumb-artigo-2.webp" alt="Pátio JCA com containers" class="artigo-card-img" loading="lazy">
+      <div class="artigo-card-body">
+        <span class="artigo-date">26 mar 2026</span>
+        <span class="artigo-tag">Guia prático</span>
+        <h2>Comprar ou alugar container: qual a melhor opção para o seu caso?</h2>
+        <p>Comprar ou alugar container? Depende do uso, do prazo e da conta que você faz. Veja o checklist com 5 perguntas que revelam a melhor opção pro seu caso.</p>
+        <span class="artigo-link">Ler artigo &rarr;</span>
+      </div>
+    </a>
+
+    <a href="container-habitavel-quanto-custa-2026.html" class="artigo-card">
+      <img src="../assets/blog/thumb-artigo-1.webp" alt="Containers empilhados em porto" class="artigo-card-img" loading="lazy">
+      <div class="artigo-card-body">
+        <span class="artigo-date">19 mar 2026</span>
+        <span class="artigo-tag">Preços</span>
+        <h2>Container habitável: quanto custa em 2026 (com tabela real de preços)</h2>
+        <p>Container habitável custa a partir de R$ 50 mil (reefer, já isolado). Veja a tabela com preços reais, a diferença entre reefer e Dry, e compare com alvenaria.</p>
+        <span class="artigo-link">Ler artigo &rarr;</span>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<!-- ====== CTA FINAL ====== -->
+<section class="cta-section">
+  <h2>Quer transformar um terreno parado em renda?</h2>
+  <p>Fale com a nossa equipe. Sem robôs, sem espera — você fala direto com quem monta container todo dia.</p>
+  <a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20vim%20pelo%20blog%20e%20gostaria%20de%20saber%20mais." class="btn-whatsapp-cta" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    Fale com a JCA
+  </a>
+</section>
+
+<!-- ====== FOOTER ====== -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <img src="../assets/logo-jca-branca.webp" alt="JCA Empreendimentos" style="height: 36px; margin-bottom: 14px;">
+      <p class="footer-brand">JCA Empreendimentos — Venda, locação e transformação de containers usados direto do Porto de Paranaguá. Atendemos todo o Brasil com procedência garantida e nota fiscal.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Páginas</h4>
+      <a href="../index.html">Início</a>
+      <a href="../produtos.html">Produtos</a>
+      <a href="../casa-container.html">Casa Container</a>
+      <a href="../precos.html">Preços</a>
+      <a href="../empresa.html">Empresa</a>
+    </div>
+    <div class="footer-col">
+      <h4>Blog</h4>
+      <a href="index.html">Artigos</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <a href="https://wa.me/5541999388789" target="_blank" rel="noopener">WhatsApp: (41) 99938-8789</a>
+      <a href="tel:+5541999388789">Telefone: (41) 99938-8789</a>
+      <p>Paranaguá — PR</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2026 JCA Empreendimentos. Todos os direitos reservados.
+  </div>
+</footer>
+
+<!-- ====== WHATSAPP FLUTUANTE ====== -->
+<a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20vim%20pelo%20blog%20e%20gostaria%20de%20saber%20mais." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp">
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<style>
+.whatsapp-float{position:fixed;bottom:24px;right:24px;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,0.25);z-index:9999;transition:transform .2s,box-shadow .2s}
+.whatsapp-float:hover{transform:scale(1.1);box-shadow:0 6px 20px rgba(0,0,0,0.3)}
+</style>
+
+<!-- ====== MODAL FORMULÁRIO BREVO ====== -->
+<div id="jca-modal-overlay" style="display:none;">
+  <div id="jca-modal">
+    <button id="jca-modal-close" aria-label="Fechar">&times;</button>
+    <div id="jca-modal-header">
+      <h3>Fale com a JCA</h3>
+      <p>Preencha para ser atendido no WhatsApp</p>
+    </div>
+    <form id="jca-lead-form">
+      <input type="text" name="nome" placeholder="Seu nome *" required>
+      <input type="email" name="email" placeholder="Seu melhor e-mail *" required>
+      <input type="tel" name="telefone" placeholder="Telefone com DDD *" required>
+      <input type="text" name="empresa" placeholder="Nome da empresa (opcional)">
+      <label class="jca-field-label">Você quer:</label>
+      <div class="jca-radio-group">
+        <label><input type="radio" name="tipo" value="Compra" required> Comprar</label>
+        <label><input type="radio" name="tipo" value="Locação"> Alugar</label>
+        <label><input type="radio" name="tipo" value="Ainda não sei"> Ainda não sei</label>
+      </div>
+      <select name="objetivo" required>
+        <option value="" disabled selected>O que pretende fazer com o container? *</option>
+        <option value="Armazenamento (obra/estoque)">Guardar materiais ou equipamentos</option>
+        <option value="Moradia (kitnet/chalé/casa)">Montar kitnet, chalé ou moradia</option>
+        <option value="Escritório/espaço comercial">Montar escritório ou espaço comercial</option>
+        <option value="Loja/quiosque/food truck">Montar loja, quiosque ou food truck</option>
+        <option value="Banheiro/vestiário">Banheiro ou vestiário</option>
+        <option value="Outro">Outro</option>
+      </select>
+      <button type="submit" id="jca-form-btn">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Enviar e falar no WhatsApp
+      </button>
+      <p class="jca-form-nota">Seus dados estão seguros. Não enviamos spam.</p>
+    </form>
+  </div>
+</div>
+<style>
+#jca-modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:10000;display:flex;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(3px)}
+#jca-modal{background:#fff;border-radius:12px;width:100%;max-width:440px;max-height:90vh;overflow-y:auto;position:relative;box-shadow:0 20px 60px rgba(0,0,0,0.3);animation:jcaSlideUp .3s ease}
+@keyframes jcaSlideUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+#jca-modal-close{position:absolute;top:12px;right:16px;background:none;border:none;font-size:28px;color:#fff;cursor:pointer;z-index:2;line-height:1;opacity:.8;transition:opacity .2s}
+#jca-modal-close:hover{opacity:1}
+#jca-modal-header{background:linear-gradient(135deg,var(--bordo) 0%,var(--bordo-escuro) 100%);padding:24px 28px 20px;border-radius:12px 12px 0 0}
+#jca-modal-header h3{color:#fff;font-size:20px;font-weight:700;margin-bottom:4px}
+#jca-modal-header p{color:rgba(255,255,255,0.8);font-size:13px;font-weight:400}
+#jca-lead-form{padding:24px 28px 20px;display:flex;flex-direction:column;gap:14px}
+#jca-lead-form input[type="text"],#jca-lead-form input[type="email"],#jca-lead-form input[type="tel"],#jca-lead-form select{width:100%;padding:12px 14px;border:1.5px solid #ddd;border-radius:8px;font-family:'Inter',sans-serif;font-size:14px;color:#333;transition:border-color .2s;background:#fff;outline:none}
+#jca-lead-form input:focus,#jca-lead-form select:focus{border-color:var(--bordo)}
+#jca-lead-form select{color:#777;cursor:pointer}
+#jca-lead-form select:valid{color:#333}
+.jca-field-label{font-size:13px;font-weight:600;color:#555;margin-bottom:-6px}
+.jca-radio-group{display:flex;gap:16px;flex-wrap:wrap}
+.jca-radio-group label{display:flex;align-items:center;gap:6px;font-size:14px;color:#444;cursor:pointer;font-weight:500}
+.jca-radio-group input[type="radio"]{accent-color:var(--bordo);width:16px;height:16px;cursor:pointer}
+#jca-form-btn{width:100%;padding:14px;background:var(--whatsapp);color:#fff;border:none;border-radius:8px;font-family:'Inter',sans-serif;font-size:15px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;transition:background .2s,transform .1s;margin-top:4px}
+#jca-form-btn:hover{background:var(--whatsapp-hover);transform:scale(1.02)}
+#jca-form-btn:active{transform:scale(.98)}
+#jca-form-btn:disabled{opacity:.6;cursor:wait}
+.jca-form-nota{text-align:center;font-size:11px;color:#999;margin-top:-4px}
+@media(max-width:480px){#jca-modal{max-width:100%;border-radius:10px}#jca-lead-form{padding:20px 20px 16px;gap:12px}#jca-modal-header{padding:20px 20px 16px}.jca-radio-group{gap:12px}}
+</style>
+<script>
+(function(){
+  var FETCH_PATH='../brevo-submit.php';
+  var overlay=document.getElementById('jca-modal-overlay'),form=document.getElementById('jca-lead-form'),btn=document.getElementById('jca-form-btn'),closeBtn=document.getElementById('jca-modal-close'),pendingUrl='';
+  var wppSvg='<svg viewBox="0 0 24 24" width="20" height="20" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>';
+  function salvarLocal(d){try{var p=JSON.parse(localStorage.getItem('jca_leads')||'[]');d._ts=Date.now();p.push(d);localStorage.setItem('jca_leads',JSON.stringify(p))}catch(e){}}
+  function removerLocal(email){try{var p=JSON.parse(localStorage.getItem('jca_leads')||'[]');p=p.filter(function(l){return l.email!==email});if(p.length)localStorage.setItem('jca_leads',JSON.stringify(p));else localStorage.removeItem('jca_leads')}catch(e){}}
+  (function(){try{var p=JSON.parse(localStorage.getItem('jca_leads')||'[]');if(!p.length)return;var now=Date.now();p.forEach(function(l){if(now-l._ts>604800000){removerLocal(l.email);return}var d={nome:l.nome,email:l.email,telefone:l.telefone,empresa:l.empresa,tipo:l.tipo,objetivo:l.objetivo,pagina:l.pagina||''};fetch(FETCH_PATH,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d),keepalive:true}).then(function(r){if(r.ok)removerLocal(l.email)}).catch(function(){})})}catch(e){}})();
+  document.addEventListener('click',function(e){var link=e.target.closest('a[href*="wa.me"]');if(!link)return;e.preventDefault();pendingUrl=link.href;overlay.style.display='flex';form.reset();setTimeout(function(){form.querySelector('input[name="nome"]').focus()},100)});
+  closeBtn.addEventListener('click',function(){overlay.style.display='none'});
+  overlay.addEventListener('click',function(e){if(e.target===overlay)overlay.style.display='none'});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')overlay.style.display='none'});
+  form.addEventListener('submit',function(e){
+    e.preventDefault();btn.disabled=true;btn.textContent='Enviando...';
+    var data={nome:form.nome.value.trim(),email:form.email.value.trim(),telefone:form.telefone.value.trim(),empresa:form.empresa.value.trim(),tipo:form.tipo?form.tipo.value:'',objetivo:form.objetivo.value,pagina:'blog-index'};
+    function resetBtn(){btn.disabled=false;btn.innerHTML=wppSvg+' Enviar e falar no WhatsApp'}
+    function irParaWhatsApp(){overlay.style.display='none';resetBtn();window.location.href=pendingUrl}
+    salvarLocal(data);
+    var timeout=setTimeout(function(){console.warn('[JCA] Timeout 5s');irParaWhatsApp()},5000);
+    fetch(FETCH_PATH,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data),keepalive:true})
+    .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
+    .then(function(result){clearTimeout(timeout);removerLocal(data.email);console.log('[JCA] Lead salvo na Brevo:',result);irParaWhatsApp()})
+    .catch(function(err){clearTimeout(timeout);console.error('[JCA] Erro ao salvar lead:',err);irParaWhatsApp()});
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var track=document.getElementById('carouselTrack');
+  var slides=track.querySelectorAll('.carousel-slide');
+  var dotsContainer=document.getElementById('carouselDots');
+  var current=0;
+  var total=slides.length;
+  var autoInterval;
+
+  // Create dots
+  for(var i=0;i<total;i++){
+    var dot=document.createElement('button');
+    dot.className='carousel-dot'+(i===0?' active':'');
+    dot.setAttribute('aria-label','Slide '+(i+1));
+    dot.dataset.index=i;
+    dot.addEventListener('click',function(){goTo(parseInt(this.dataset.index))});
+    dotsContainer.appendChild(dot);
+  }
+
+  function goTo(index){
+    current=index;
+    if(current<0)current=total-1;
+    if(current>=total)current=0;
+    track.style.transform='translateX(-'+current*100+'%)';
+    var dots=dotsContainer.querySelectorAll('.carousel-dot');
+    for(var i=0;i<dots.length;i++){dots[i].className='carousel-dot'+(i===current?' active':'');}
+  }
+
+  window.moveCarousel=function(dir){goTo(current+dir);resetAuto()};
+
+  function resetAuto(){clearInterval(autoInterval);autoInterval=setInterval(function(){goTo(current+1)},5000);}
+  autoInterval=setInterval(function(){goTo(current+1)},5000);
+
+  // Swipe support
+  var startX=0;
+  track.addEventListener('touchstart',function(e){startX=e.touches[0].clientX},{passive:true});
+  track.addEventListener('touchend',function(e){var diff=startX-e.changedTouches[0].clientX;if(Math.abs(diff)>50){moveCarousel(diff>0?1:-1)}});
+})();
+</script>
+
+</body>
+</html>

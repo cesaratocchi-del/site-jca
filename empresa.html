@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Empresa — JCA Empreendimentos | Quem Somos</title>
+<meta name="description" content="Conheça a JCA Empreendimentos. Venda, locação e transformação de containers usados direto do Porto de Paranaguá, com procedência e nota fiscal.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="canonical" href="https://vendadecontainersusados.com.br/empresa.html">
+<meta property="og:title" content="Empresa — JCA Empreendimentos | Quem Somos">
+<meta property="og:description" content="Conheça a JCA Empreendimentos. Venda, locação e transformação de containers usados direto do Porto de Paranaguá, com procedência e nota fiscal.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vendadecontainersusados.com.br/empresa.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; color: #333; background: #fff; line-height: 1.6; }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+
+:root {
+  --laranja: #FF6600;
+  --bordo: #8C1414;
+  --bordo-escuro: #6B0F0F;
+  --branco: #FFFFFF;
+  --cinza-claro: #F5F5F5;
+  --cinza-texto: #555;
+  --escuro: #1a1a1a;
+  --whatsapp: #25D366;
+  --whatsapp-hover: #1EBE57;
+}
+
+/* ====== HEADER ====== */
+.header {
+  background: var(--escuro);
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.header-logo { height: 44px; }
+.header-nav { display: flex; align-items: center; gap: 32px; }
+.header-nav a {
+  color: var(--branco);
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s;
+  letter-spacing: 0.3px;
+}
+.header-nav a:hover { color: var(--laranja); }
+.header-nav a.active { color: var(--laranja); }
+.btn-whatsapp-header {
+  background: var(--whatsapp);
+  color: var(--branco) !important;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.2s;
+}
+.btn-whatsapp-header:hover { background: var(--whatsapp-hover); }
+.btn-whatsapp-header svg { width: 18px; height: 18px; fill: #fff; }
+.menu-toggle { display: none; background: none; border: none; cursor: pointer; }
+.menu-toggle span { display: block; width: 24px; height: 2px; background: #fff; margin: 5px 0; transition: 0.3s; }
+
+/* ====== HERO ====== */
+.hero {
+  background: linear-gradient(135deg, rgba(140,20,20,0.88) 0%, rgba(107,15,15,0.90) 100%), url('assets/foto empresa/patio-jca.webp') center/cover no-repeat;
+  padding: 80px 40px;
+  text-align: center;
+  color: var(--branco);
+}
+.hero h1 { font-size: 42px; font-weight: 800; margin-bottom: 16px; }
+.hero p { font-size: 18px; max-width: 700px; margin: 0 auto; opacity: 0.9; }
+
+/* ====== SEÇÕES ====== */
+.section { padding: 80px 40px; max-width: 1100px; margin: 0 auto; }
+.section-gray { background: var(--cinza-claro); }
+.section-title {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: var(--bordo);
+}
+.section-title-center { text-align: center; }
+.section-subtitle {
+  font-size: 16px;
+  color: var(--cinza-texto);
+  max-width: 650px;
+  margin-bottom: 32px;
+}
+.section-subtitle-center {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 48px;
+}
+
+/* ====== QUEM SOMOS ====== */
+.sobre-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+.sobre-text p {
+  font-size: 15px;
+  color: var(--cinza-texto);
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+.sobre-text p strong { color: var(--bordo); }
+.sobre-highlight {
+  background: linear-gradient(135deg, var(--laranja) 0%, #e85500 100%);
+  border-radius: 16px;
+  padding: 40px;
+  color: #fff;
+}
+.sobre-highlight h3 { font-size: 20px; font-weight: 700; margin-bottom: 20px; }
+.highlight-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+.highlight-item:last-child { margin-bottom: 0; }
+.highlight-item svg { width: 24px; height: 24px; fill: #fff; flex-shrink: 0; margin-top: 2px; }
+.highlight-item div p { font-size: 14px; opacity: 0.95; }
+.highlight-item div strong { font-size: 15px; display: block; margin-bottom: 2px; }
+
+/* ====== NÚMEROS ====== */
+.numbers-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+.number-item { text-align: center; }
+.number-item .num {
+  font-size: 48px;
+  font-weight: 800;
+  color: var(--laranja);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.number-item h4 { font-size: 15px; font-weight: 600; color: var(--bordo); margin-bottom: 4px; }
+.number-item p { font-size: 13px; color: var(--cinza-texto); }
+
+/* ====== CARROSSEL CLIENTES ====== */
+.carrossel-wrapper {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  padding: 20px 0;
+}
+.carrossel-wrapper::before,
+.carrossel-wrapper::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 100px;
+  z-index: 2;
+  pointer-events: none;
+}
+.carrossel-wrapper::before { left: 0; background: linear-gradient(to right, #fff, transparent); }
+.carrossel-wrapper::after { right: 0; background: linear-gradient(to left, #fff, transparent); }
+.carrossel-track {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  animation: scroll-carrossel 35s linear infinite;
+  width: max-content;
+}
+.carrossel-track:hover { animation-play-state: paused; }
+.carrossel-item {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--branco);
+  padding: 16px 32px;
+  border-radius: 10px;
+  min-width: 200px;
+  height: 100px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+}
+.carrossel-item:hover { transform: scale(1.05); box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
+.carrossel-item img {
+  max-height: 70px;
+  max-width: 170px;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: 0.6;
+  transition: filter 0.3s, opacity 0.3s;
+}
+.carrossel-item:hover img { filter: grayscale(0%); opacity: 1; }
+@keyframes scroll-carrossel {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ====== VALORES ====== */
+.valores-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.valor-card {
+  background: var(--branco);
+  border-radius: 12px;
+  padding: 36px 28px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  text-align: center;
+  border-top: 4px solid var(--laranja);
+}
+.valor-card svg { width: 48px; height: 48px; margin: 0 auto 16px; }
+.valor-card h3 { font-size: 18px; font-weight: 700; color: var(--bordo); margin-bottom: 8px; }
+.valor-card p { font-size: 14px; color: var(--cinza-texto); line-height: 1.7; }
+
+/* ====== CTA ====== */
+.cta-section {
+  background: linear-gradient(135deg, var(--laranja) 0%, #e85500 100%);
+  padding: 64px 40px;
+  text-align: center;
+  color: var(--branco);
+}
+.cta-section h2 { font-size: 30px; font-weight: 800; margin-bottom: 14px; }
+.cta-section p { font-size: 16px; margin-bottom: 28px; opacity: 0.95; }
+.btn-whatsapp-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--whatsapp);
+  color: #fff;
+  padding: 16px 36px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  transition: background 0.2s, transform 0.2s;
+}
+.btn-whatsapp-cta:hover { background: var(--whatsapp-hover); transform: scale(1.03); }
+.btn-whatsapp-cta svg { width: 22px; height: 22px; fill: #fff; }
+
+/* ====== FOOTER ====== */
+.footer {
+  background: var(--escuro);
+  color: #aaa;
+  padding: 48px 40px 24px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.footer-col h4 {
+  color: var(--branco);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.footer-col p, .footer-col a {
+  font-size: 13px;
+  color: #999;
+  line-height: 2;
+  display: block;
+}
+.footer-col a:hover { color: var(--laranja); }
+.footer-brand { font-size: 12px; line-height: 1.7; }
+.footer-bottom {
+  max-width: 1200px;
+  margin: 32px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  text-align: center;
+  font-size: 12px;
+  color: #666;
+}
+
+/* ====== RESPONSIVO ====== */
+@media (max-width: 768px) {
+  .header { padding: 0 20px; }
+  .header-nav {
+    display: none;
+    position: absolute;
+    top: 70px; left: 0; right: 0;
+    background: var(--escuro);
+    flex-direction: column;
+    padding: 20px;
+    gap: 16px;
+  }
+  .header-nav.open { display: flex; }
+  .menu-toggle { display: block; }
+  .hero { padding: 50px 20px; }
+  .hero h1 { font-size: 28px; }
+  .hero p { font-size: 15px; }
+  .section { padding: 50px 20px; }
+  .section-title { font-size: 24px; }
+  .sobre-content { grid-template-columns: 1fr; gap: 32px; }
+  .numbers-grid { grid-template-columns: repeat(2, 1fr); }
+  .valores-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .cta-section { padding: 48px 20px; }
+  .cta-section h2 { font-size: 22px; }
+}
+
+/* ===== MENU COMPACTO NA FAIXA INTERMEDIARIA =====
+   Com seis itens o cabeçalho precisa de ~969px. O hambúrguer entrava só
+   em 768px, então entre 769 e 968 o menu estourava para fora da tela.
+   Aqui ele usa o mesmo menu compacto do celular até 999px. */
+@media (min-width: 769px) and (max-width: 999px) {
+  .header { padding: 0 24px; }
+  .header-nav {
+    display: none;
+    position: absolute;
+    top: 70px; left: 0; right: 0;
+    background: var(--escuro);
+    flex-direction: column;
+    padding: 20px;
+    gap: 16px;
+  }
+  .header-nav.open { display: flex; }
+  .menu-toggle { display: block; }
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "name": "Sobre a JCA Empreendimentos",
+  "description": "Conheça a JCA Empreendimentos. Venda, locação e transformação de containers usados direto do Porto de Paranaguá.",
+  "url": "https://www.vendadecontainersusados.com.br/empresa.html",
+  "mainEntity": {
+    "@type": "LocalBusiness",
+    "name": "JCA Empreendimentos",
+    "telephone": "+5541999388789",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Paranaguá",
+      "addressRegion": "PR",
+      "addressCountry": "BR"
+    }
+  }
+}
+</script>
+</head>
+<body>
+
+<!-- ====== HEADER ====== -->
+<header class="header">
+  <a href="index.html">
+    <img src="assets/logo-jca-branca.webp" alt="JCA Empreendimentos" class="header-logo">
+  </a>
+  <button class="menu-toggle" onclick="document.querySelector('.header-nav').classList.toggle('open')" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="header-nav">
+    <a href="index.html">Início</a>
+    <a href="produtos.html">Produtos</a>
+    <a href="casa-container.html">Casa Container</a>
+    <a href="precos.html">Preços</a>
+    <a href="blog/index.html">Blog</a>
+    <a href="empresa.html" class="active">Empresa</a>
+    <a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais." class="btn-whatsapp-header" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Fale Conosco
+    </a>
+  </nav>
+</header>
+
+<!-- ====== HERO ====== -->
+<section class="hero">
+  <h1>Quem Somos</h1>
+  <p>Com sede em Paranaguá e capacidade de envio nacional — presente no mercado de containers há mais de uma década.</p>
+</section>
+
+<!-- ====== SOBRE ====== -->
+<section class="section">
+  <div class="sobre-content">
+    <div class="sobre-text">
+      <h2 class="section-title">JCA Empreendimentos</h2>
+      <p class="section-subtitle">Mais do que vender containers — ajudamos você a transformar aço em oportunidade.</p>
+      <p>A <strong>JCA Empreendimentos</strong> é uma empresa com sede em <strong>Paranaguá — PR</strong>, especializada na <strong>venda, locação, reforma e projetos personalizados</strong> de containers marítimos usados.</p>
+      <p>Nossa operação funciona direto do Porto de Paranaguá, o que nos dá acesso a containers de <strong>procedência garantida</strong>, liberados de armadores, com documentação e nota fiscal.</p>
+      <p>Atendemos desde empresas que precisam de um depósito rápido até <strong>empreendedores que querem transformar um terreno parado em renda</strong> — com kitnets, chalés e vilas em containers reefer.</p>
+      <p>Nosso diferencial é simples: <strong>consultoria honesta</strong>. A gente não empurra o container mais barato. A gente recomenda o que faz sentido pro seu projeto — mesmo que isso signifique dizer "não compra o Dry, vai de Reefer".</p>
+    </div>
+
+    <div class="sobre-highlight">
+      <h3>Nossos serviços</h3>
+      <div class="highlight-item">
+        <svg viewBox="0 0 24 24"><path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+        <div>
+          <strong>Venda de containers</strong>
+          <p>Dry 20', Dry 40' (DC e HC), Reefer 40'. Sempre com procedência.</p>
+        </div>
+      </div>
+      <div class="highlight-item">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z" fill="none" stroke="#fff" stroke-width="1.5"/><path d="M4 12h16M12 4v16" stroke="#fff" stroke-width="1"/></svg>
+        <div>
+          <strong>Locação</strong>
+          <p>Contratos flexíveis para obras, eventos e operações logísticas.</p>
+        </div>
+      </div>
+      <div class="highlight-item">
+        <svg viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-4 0a1 1 0 01-1-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 01-1 1m-2 0h2" fill="none" stroke="#fff" stroke-width="1.5"/></svg>
+        <div>
+          <strong>Transformações habitáveis</strong>
+          <p>Kitnets, escritórios e banheiros em reefer — do projeto à entrega.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== NÚMEROS ====== -->
+<div class="section-gray">
+  <section class="section">
+    <h2 class="section-title section-title-center">JCA em números</h2>
+    <p class="section-subtitle section-subtitle-center">Resultados que falam por si.</p>
+    <div class="numbers-grid">
+      <div class="number-item">
+        <div class="num">10+</div>
+        <h4>Anos de mercado</h4>
+        <p>Experiência consolidada no setor de containers</p>
+      </div>
+      <div class="number-item">
+        <div class="num">48+</div>
+        <h4>Kitnets em containers</h4>
+        <p>Entregues nos últimos 12 meses</p>
+      </div>
+      <div class="number-item">
+        <div class="num">BR</div>
+        <h4>Entrega nacional</h4>
+        <p>Enviamos para todo o Brasil</p>
+      </div>
+      <div class="number-item">
+        <div class="num">100%</div>
+        <h4>Com nota fiscal</h4>
+        <p>Toda operação documentada e legal</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ====== CLIENTES ====== -->
+<section class="section">
+  <h2 class="section-title section-title-center">Empresas que confiam no nosso trabalho</h2>
+  <p class="section-subtitle section-subtitle-center">Atendemos desde grandes operações logísticas até empreendedores individuais.</p>
+  <div class="carrossel-wrapper">
+    <div class="carrossel-track">
+      <!-- Primeira cópia -->
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/1.Havan.webp" alt="Havan"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/2.-TCP.webp" alt="TCP"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/3.-Terin.webp" alt="Terin"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/4.-Coopavel.webp" alt="Coopavel"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/5.-BCA.webp" alt="BCA"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/6.-Fortepar.webp" alt="Fortepar"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/7.-Masterplate.webp" alt="Masterplate"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/8.-Fortesolo.webp" alt="Fortesolo"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/9.-Rotterdan.webp" alt="Rotterdan"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/10.-Adriana-Zela.webp" alt="Adriana Zela"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/11.-Big-Master.webp" alt="Big Master"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/12.Bavaresco.webp" alt="Bavaresco"></div>
+      <!-- Duplicado para loop infinito -->
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/1.Havan.webp" alt="Havan"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/2.-TCP.webp" alt="TCP"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/3.-Terin.webp" alt="Terin"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/4.-Coopavel.webp" alt="Coopavel"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/5.-BCA.webp" alt="BCA"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/6.-Fortepar.webp" alt="Fortepar"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/7.-Masterplate.webp" alt="Masterplate"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/8.-Fortesolo.webp" alt="Fortesolo"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/9.-Rotterdan.webp" alt="Rotterdan"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/10.-Adriana-Zela.webp" alt="Adriana Zela"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/11.-Big-Master.webp" alt="Big Master"></div>
+      <div class="carrossel-item"><img src="assets/Logos-Clientes/12.Bavaresco.webp" alt="Bavaresco"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ====== VALORES ====== -->
+<div class="section-gray">
+  <section class="section">
+    <h2 class="section-title section-title-center">Nossos valores</h2>
+    <p class="section-subtitle section-subtitle-center">O que guia cada negociação e cada entrega.</p>
+    <div class="valores-grid">
+      <div class="valor-card">
+        <svg width="90" height="90" viewBox="0 0 90 90" style="display: block; margin: 0 auto 16px;">
+          <circle cx="45" cy="45" r="45" fill="#8C1414"/>
+          <!-- Escudo com checkmark — Procedência -->
+          <path d="M45 20 L62 28 L62 44 C62 56 54 64 45 68 C36 64 28 56 28 44 L28 28 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M36 44 L42 50 L54 38" fill="none" stroke="#FF6600" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <h3>Procedência</h3>
+        <p>Só trabalhamos com containers de origem verificada, liberados de armadores, com toda a documentação.</p>
+      </div>
+      <div class="valor-card">
+        <svg width="90" height="90" viewBox="0 0 90 90" style="display: block; margin: 0 auto 16px;">
+          <circle cx="45" cy="45" r="45" fill="#8C1414"/>
+          <!-- Aperto de mão — Honestidade -->
+          <path d="M26 48 L33 41 L40 41 L45 36 L52 36 L58 42" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M64 48 L58 42 L50 50 L43 50 L38 55" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M26 48 L33 55 L38 55" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M43 50 L48 55" fill="none" stroke="#FF6600" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M47 47 L52 52" fill="none" stroke="#FF6600" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Punhos -->
+          <rect x="20" y="40" width="8" height="16" rx="2" fill="none" stroke="#fff" stroke-width="2"/>
+          <rect x="62" y="40" width="8" height="16" rx="2" fill="none" stroke="#fff" stroke-width="2"/>
+        </svg>
+        <h3>Honestidade</h3>
+        <p>Recomendamos o que é melhor pro seu projeto — mesmo que não seja a opção mais cara. Consultoria de verdade.</p>
+      </div>
+      <div class="valor-card">
+        <svg width="90" height="90" viewBox="0 0 90 90" style="display: block; margin: 0 auto 16px;">
+          <circle cx="45" cy="45" r="45" fill="#8C1414"/>
+          <!-- Documento com lupa — Transparência -->
+          <rect x="28" y="22" width="28" height="36" rx="2" fill="none" stroke="#fff" stroke-width="2.5"/>
+          <line x1="34" y1="32" x2="50" y2="32" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+          <line x1="34" y1="38" x2="50" y2="38" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+          <line x1="34" y1="44" x2="44" y2="44" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+          <!-- Lupa -->
+          <circle cx="55" cy="52" r="10" fill="none" stroke="#FF6600" stroke-width="2.5"/>
+          <line x1="62" y1="59" x2="68" y2="65" stroke="#FF6600" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <h3>Transparência</h3>
+        <p>Preço justo, nota fiscal em toda operação e comunicação clara do início ao fim. Sem surpresas.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ====== CTA FINAL ====== -->
+<section class="cta-section">
+  <h2>Vamos conversar sobre o seu projeto?</h2>
+  <p>Seja pra comprar, alugar ou transformar — estamos prontos pra ajudar.</p>
+  <a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20da%20empresa%20e%20gostaria%20de%20saber%20mais." class="btn-whatsapp-cta" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    Fale com a JCA
+  </a>
+</section>
+
+<!-- ====== FOOTER ====== -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <img src="assets/logo-jca-branca.webp" alt="JCA Empreendimentos" style="height: 36px; margin-bottom: 14px;">
+      <p class="footer-brand">JCA Empreendimentos — Venda, locação e transformação de containers usados direto do Porto de Paranaguá. Atendemos todo o Brasil com procedência garantida e nota fiscal.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Páginas</h4>
+      <a href="index.html">Início</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="casa-container.html">Casa Container</a>
+      <a href="precos.html">Preços</a>
+      <a href="empresa.html">Empresa</a>
+    </div>
+    <div class="footer-col">
+      <h4>Blog</h4>
+      <a href="blog/index.html">Artigos</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <a href="https://wa.me/5541999388789" target="_blank" rel="noopener">WhatsApp: (41) 99938-8789</a>
+      <a href="tel:+5541999388789">Telefone: (41) 99938-8789</a>
+      <p>Paranaguá — PR</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2026 JCA Empreendimentos. Todos os direitos reservados.
+  </div>
+</footer>
+
+<!-- ====== WHATSAPP FLUTUANTE ====== -->
+<a href="https://wa.me/5541999388789?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp">
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<style>
+.whatsapp-float{position:fixed;bottom:24px;right:24px;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,0.25);z-index:9999;transition:transform .2s,box-shadow .2s}
+.whatsapp-float:hover{transform:scale(1.1);box-shadow:0 6px 20px rgba(0,0,0,0.3)}
+</style>
+
+<!-- ====== MODAL FORMULÁRIO BREVO ====== -->
+<div id="jca-modal-overlay" style="display:none;">
+  <div id="jca-modal">
+    <button id="jca-modal-close" aria-label="Fechar">&times;</button>
+    <div id="jca-modal-header">
+      <h3>Fale com a JCA</h3>
+      <p>Preencha para ser atendido no WhatsApp</p>
+    </div>
+    <form id="jca-lead-form">
+      <input type="text" name="nome" placeholder="Seu nome *" required>
+      <input type="email" name="email" placeholder="Seu melhor e-mail *" required>
+      <input type="tel" name="telefone" placeholder="Telefone com DDD *" required>
+      <input type="text" name="empresa" placeholder="Nome da empresa (opcional)">
+      <label class="jca-field-label">Você quer:</label>
+      <div class="jca-radio-group">
+        <label><input type="radio" name="tipo" value="Compra" required> Comprar</label>
+        <label><input type="radio" name="tipo" value="Locação"> Alugar</label>
+        <label><input type="radio" name="tipo" value="Ainda não sei"> Ainda não sei</label>
+      </div>
+      <select name="objetivo" required>
+        <option value="" disabled selected>O que pretende fazer com o container? *</option>
+        <option value="Armazenamento (obra/estoque)">Guardar materiais ou equipamentos</option>
+        <option value="Moradia (kitnet/chalé/casa)">Montar kitnet, chalé ou moradia</option>
+        <option value="Escritório/espaço comercial">Montar escritório ou espaço comercial</option>
+        <option value="Loja/quiosque/food truck">Montar loja, quiosque ou food truck</option>
+        <option value="Banheiro/vestiário">Banheiro ou vestiário</option>
+        <option value="Outro">Outro</option>
+      </select>
+      <button type="submit" id="jca-form-btn">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Enviar e falar no WhatsApp
+      </button>
+      <p class="jca-form-nota">Seus dados estão seguros. Não enviamos spam.</p>
+    </form>
+  </div>
+</div>
+
+<style>
+#jca-modal-overlay {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.6);
+  z-index: 10000; display: flex; align-items: center; justify-content: center;
+  padding: 20px; backdrop-filter: blur(3px);
+}
+#jca-modal {
+  background: #fff; border-radius: 12px; width: 100%; max-width: 440px;
+  max-height: 90vh; overflow-y: auto; position: relative;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3); animation: jcaSlideUp 0.3s ease;
+}
+@keyframes jcaSlideUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+#jca-modal-close {
+  position: absolute; top: 12px; right: 16px; background: none; border: none;
+  font-size: 28px; color: #fff; cursor: pointer; z-index: 2; line-height: 1;
+  opacity: 0.8; transition: opacity 0.2s;
+}
+#jca-modal-close:hover { opacity: 1; }
+#jca-modal-header {
+  background: linear-gradient(135deg, var(--bordo) 0%, var(--bordo-escuro) 100%);
+  padding: 24px 28px 20px; border-radius: 12px 12px 0 0;
+}
+#jca-modal-header h3 {
+  color: #fff; font-size: 20px; font-weight: 700; margin-bottom: 4px;
+}
+#jca-modal-header p {
+  color: rgba(255,255,255,0.8); font-size: 13px; font-weight: 400;
+}
+#jca-lead-form {
+  padding: 24px 28px 20px; display: flex; flex-direction: column; gap: 14px;
+}
+#jca-lead-form input[type="text"],
+#jca-lead-form input[type="email"],
+#jca-lead-form input[type="tel"],
+#jca-lead-form select {
+  width: 100%; padding: 12px 14px; border: 1.5px solid #ddd; border-radius: 8px;
+  font-family: 'Inter', sans-serif; font-size: 14px; color: #333;
+  transition: border-color 0.2s; background: #fff; outline: none;
+}
+#jca-lead-form input:focus,
+#jca-lead-form select:focus { border-color: var(--bordo); }
+#jca-lead-form select { color: #777; cursor: pointer; }
+#jca-lead-form select:valid { color: #333; }
+.jca-field-label {
+  font-size: 13px; font-weight: 600; color: #555; margin-bottom: -6px;
+}
+.jca-radio-group {
+  display: flex; gap: 16px; flex-wrap: wrap;
+}
+.jca-radio-group label {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 14px; color: #444; cursor: pointer; font-weight: 500;
+}
+.jca-radio-group input[type="radio"] {
+  accent-color: var(--bordo); width: 16px; height: 16px; cursor: pointer;
+}
+#jca-form-btn {
+  width: 100%; padding: 14px; background: var(--whatsapp); color: #fff;
+  border: none; border-radius: 8px; font-family: 'Inter', sans-serif;
+  font-size: 15px; font-weight: 700; cursor: pointer;
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  transition: background 0.2s, transform 0.1s; margin-top: 4px;
+}
+#jca-form-btn:hover { background: var(--whatsapp-hover); transform: scale(1.02); }
+#jca-form-btn:active { transform: scale(0.98); }
+#jca-form-btn:disabled { opacity: 0.6; cursor: wait; }
+.jca-form-nota {
+  text-align: center; font-size: 11px; color: #999; margin-top: -4px;
+}
+@media (max-width: 480px) {
+  #jca-modal { max-width: 100%; border-radius: 10px; }
+  #jca-lead-form { padding: 20px 20px 16px; gap: 12px; }
+  #jca-modal-header { padding: 20px 20px 16px; }
+  .jca-radio-group { gap: 12px; }
+}
+</style>
+
+<script>
+(function() {
+  var FETCH_PATH = 'brevo-submit.php';
+  var overlay = document.getElementById('jca-modal-overlay');
+  var form = document.getElementById('jca-lead-form');
+  var btn = document.getElementById('jca-form-btn');
+  var closeBtn = document.getElementById('jca-modal-close');
+  var pendingUrl = '';
+  var wppSvg = '<svg viewBox="0 0 24 24" width="20" height="20" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>';
+
+  function salvarLocal(d){try{var p=JSON.parse(localStorage.getItem('jca_leads')||'[]');d._ts=Date.now();p.push(d);localStorage.setItem('jca_leads',JSON.stringify(p))}catch(e){}}
+  function removerLocal(email){try{var p=JSON.parse(localStorage.getItem('jca_leads')||'[]');p=p.filter(function(l){return l.email!==email});if(p.length)localStorage.setItem('jca_leads',JSON.stringify(p));else localStorage.removeItem('jca_leads')}catch(e){}}
+  (function(){try{var p=JSON.parse(localStorage.getItem('jca_leads')||'[]');if(!p.length)return;var now=Date.now();p.forEach(function(l){if(now-l._ts>604800000){removerLocal(l.email);return}var d={nome:l.nome,email:l.email,telefone:l.telefone,empresa:l.empresa,tipo:l.tipo,objetivo:l.objetivo,pagina:l.pagina||''};fetch(FETCH_PATH,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d),keepalive:true}).then(function(r){if(r.ok)removerLocal(l.email)}).catch(function(){})})}catch(e){}})();
+
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('a[href*="wa.me"]');
+    if (!link) return;
+    e.preventDefault();
+    pendingUrl = link.href;
+    overlay.style.display = 'flex';
+    form.reset();
+    setTimeout(function() { form.querySelector('input[name="nome"]').focus(); }, 100);
+  });
+
+  closeBtn.addEventListener('click', function() { overlay.style.display = 'none'; });
+  overlay.addEventListener('click', function(e) {
+    if (e.target === overlay) overlay.style.display = 'none';
+  });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') overlay.style.display = 'none';
+  });
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    btn.disabled = true;
+    btn.textContent = 'Enviando...';
+
+    var data = {
+      nome: form.nome.value.trim(),
+      email: form.email.value.trim(),
+      telefone: form.telefone.value.trim(),
+      empresa: form.empresa.value.trim(),
+      tipo: form.tipo ? form.tipo.value : '',
+      objetivo: form.objetivo.value,
+      pagina: 'empresa'
+    };
+
+    function resetBtn() { btn.disabled = false; btn.innerHTML = wppSvg + ' Enviar e falar no WhatsApp'; }
+    function irParaWhatsApp() { overlay.style.display = 'none'; resetBtn(); window.location.href = pendingUrl; }
+
+    salvarLocal(data);
+    var timeout = setTimeout(function() { console.warn('[JCA] Timeout 5s'); irParaWhatsApp(); }, 5000);
+
+    fetch(FETCH_PATH, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data),
+      keepalive: true
+    })
+    .then(function(r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function(result) { clearTimeout(timeout); removerLocal(data.email); console.log('[JCA] Lead salvo na Brevo:', result); irParaWhatsApp(); })
+    .catch(function(err) { clearTimeout(timeout); console.error('[JCA] Erro ao salvar lead:', err); irParaWhatsApp(); });
+  });
+})();
+</script>
+
+</body>
+</html>
