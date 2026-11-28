@@ -32,7 +32,7 @@ jobs:
           FTP_HOST: br.brasil127-3783.com.br
           FTP_USUARIO: ${{ secrets.FTP_USUARIO }}
           FTP_SENHA: ${{ secrets.FTP_SENHA }}
-          FTP_DESTINO: public_html
+          FTP_DESTINO: /   # a conta "deploy" ja comeca dentro da public_html
           ANTES: ${{ github.event_name == 'push' && github.event.before || '' }}
           DEPOIS: ${{ github.sha }}
         run: python .github/deploy/subir.py
